@@ -868,15 +868,14 @@ export function Option3Lar42() {
       </main>
 
       {/* ================================================================
-          SECTION 8: MIDNIGHT NAVY EDITORIAL FOOTER
-          (mirrors LAR42 "Mantente informado")
+          SECTION 8: EDITORIAL FOOTER (White background, black text)
       ================================================================ */}
-      <footer className="w-full bg-[#041122] text-white">
+      <footer className="w-full bg-white text-black">
         <div className="mx-auto max-w-[1360px] px-6 py-20 md:px-12 lg:px-16">
           {/* Top Newsletter Row */}
-          <div className="grid grid-cols-1 items-end gap-10 border-b border-white/12 pb-16 lg:grid-cols-12">
+          <div className="grid grid-cols-1 items-end gap-10 border-b border-black/15 pb-16 lg:grid-cols-12">
             <div className="lg:col-span-6">
-              <h2 className="font-lar42-display text-[clamp(2.9rem,4.9vw,4.55rem)] font-normal leading-[0.92] tracking-[-0.02em] text-white">
+              <h2 className="font-lar42-display text-[clamp(2.9rem,4.9vw,4.55rem)] font-normal leading-[0.92] tracking-[-0.02em] text-black">
                 Stay
                 <br />
                 informed
@@ -884,15 +883,15 @@ export function Option3Lar42() {
             </div>
 
             <div className="lg:col-span-5 lg:col-start-8">
-              <p className="text-[10px] font-medium tracking-[0.1em] text-white/60 uppercase">
+              <p className="text-[10px] font-medium tracking-[0.1em] text-black uppercase">
                 Newsletter
               </p>
-              <p className="mt-2 text-[12.5px] font-normal tracking-[-0.005em] text-white/85">
+              <p className="mt-2 text-[12.5px] font-normal tracking-[-0.005em] text-black">
                 New collections, landmark projects, and updates from Sayyar.
               </p>
               <form
                 onSubmit={handleNewsletter}
-                className="mt-5 flex items-center justify-between gap-4 border-b border-white/30 pb-2.5"
+                className="mt-5 flex items-center justify-between gap-4 border-b border-black/35 pb-2.5"
                 noValidate
               >
                 <input
@@ -901,11 +900,11 @@ export function Option3Lar42() {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Your email address"
                   aria-label="Your email address"
-                  className="w-full bg-transparent text-[12.5px] font-normal text-white placeholder:text-white/45 outline-none"
+                  className="w-full bg-transparent text-[12.5px] font-normal text-black placeholder:text-black/50 outline-none"
                 />
                 <button
                   type="submit"
-                  className="inline-flex shrink-0 cursor-pointer items-center gap-2 whitespace-nowrap text-[11.5px] font-medium tracking-[-0.01em] text-white transition-opacity hover:opacity-70"
+                  className="inline-flex shrink-0 cursor-pointer items-center gap-2 whitespace-nowrap text-[11.5px] font-medium tracking-[-0.01em] text-black transition-opacity hover:opacity-60"
                 >
                   <span>Subscribe</span>
                   <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.3} />
@@ -914,7 +913,7 @@ export function Option3Lar42() {
               {newsletterMsg && (
                 <p
                   className={`mt-2.5 text-[11.5px] font-normal ${
-                    newsletterMsg.kind === 'error' ? 'text-red-300' : 'text-white/85'
+                    newsletterMsg.kind === 'error' ? 'text-red-700' : 'text-black'
                   }`}
                 >
                   {newsletterMsg.text}
@@ -926,15 +925,15 @@ export function Option3Lar42() {
           {/* 4-Column Sitemap Directory */}
           <div className="grid grid-cols-2 gap-10 py-14 sm:grid-cols-4">
             <div>
-              <h3 className="text-[10px] font-medium tracking-[0.08em] text-white/55 uppercase">
+              <h3 className="text-[10px] font-medium tracking-[0.08em] text-black uppercase">
                 Explore
               </h3>
-              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-white/80">
+              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-black">
                 <li>
                   <button
                     type="button"
                     onClick={() => openModal({ type: 'profile', section: 'profile' })}
-                    className="cursor-pointer transition-colors hover:text-white"
+                    className="cursor-pointer transition-opacity hover:opacity-60"
                   >
                     Company Profile
                   </button>
@@ -943,7 +942,7 @@ export function Option3Lar42() {
                   <button
                     type="button"
                     onClick={() => openModal({ type: 'profile', section: 'vision' })}
-                    className="cursor-pointer transition-colors hover:text-white"
+                    className="cursor-pointer transition-opacity hover:opacity-60"
                   >
                     Vision &amp; Values
                   </button>
@@ -952,7 +951,7 @@ export function Option3Lar42() {
                   <button
                     type="button"
                     onClick={() => openModal({ type: 'profile', section: 'chairman' })}
-                    className="cursor-pointer transition-colors hover:text-white"
+                    className="cursor-pointer transition-opacity hover:opacity-60"
                   >
                     Chairman&apos;s Message
                   </button>
@@ -961,7 +960,7 @@ export function Option3Lar42() {
                   <button
                     type="button"
                     onClick={() => openModal({ type: 'profile', section: 'board' })}
-                    className="cursor-pointer transition-colors hover:text-white"
+                    className="cursor-pointer transition-opacity hover:opacity-60"
                   >
                     Board of Directors
                   </button>
@@ -970,7 +969,7 @@ export function Option3Lar42() {
                   <button
                     type="button"
                     onClick={() => openModal({ type: 'brands' })}
-                    className="cursor-pointer transition-colors hover:text-white"
+                    className="cursor-pointer transition-opacity hover:opacity-60"
                   >
                     Brands We Serve
                   </button>
@@ -979,7 +978,7 @@ export function Option3Lar42() {
                   <button
                     type="button"
                     onClick={() => openModal({ type: 'careers' })}
-                    className="cursor-pointer transition-colors hover:text-white"
+                    className="cursor-pointer transition-opacity hover:opacity-60"
                   >
                     Careers
                   </button>
@@ -988,7 +987,7 @@ export function Option3Lar42() {
                   <button
                     type="button"
                     onClick={() => openModal({ type: 'brochure' })}
-                    className="cursor-pointer transition-colors hover:text-white"
+                    className="cursor-pointer transition-opacity hover:opacity-60"
                   >
                     Corporate Brochure
                   </button>
@@ -997,16 +996,16 @@ export function Option3Lar42() {
             </div>
 
             <div>
-              <h3 className="text-[10px] font-medium tracking-[0.08em] text-white/55 uppercase">
+              <h3 className="text-[10px] font-medium tracking-[0.08em] text-black uppercase">
                 Divisions
               </h3>
-              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-white/80">
+              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-black">
                 {DIVISIONS.map((d) => (
                   <li key={d.id}>
                     <button
                       type="button"
                       onClick={() => openModal({ type: 'divisions', id: d.id })}
-                      className="cursor-pointer text-left transition-colors hover:text-white"
+                      className="cursor-pointer text-left transition-opacity hover:opacity-60"
                     >
                       {d.title
                         .toLowerCase()
@@ -1016,16 +1015,16 @@ export function Option3Lar42() {
                 ))}
               </ul>
 
-              <h3 className="mt-8 text-[10px] font-medium tracking-[0.08em] text-white/55 uppercase">
+              <h3 className="mt-8 text-[10px] font-medium tracking-[0.08em] text-black uppercase">
                 Projects
               </h3>
-              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-white/80">
+              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-black">
                 {PROJECTS.slice(0, 3).map((p) => (
                   <li key={p.id}>
                     <button
                       type="button"
                       onClick={() => openModal({ type: 'project', id: p.id })}
-                      className="cursor-pointer text-left transition-colors hover:text-white"
+                      className="cursor-pointer text-left transition-opacity hover:opacity-60"
                     >
                       {p.shortTitle}
                     </button>
@@ -1035,18 +1034,18 @@ export function Option3Lar42() {
             </div>
 
             <div>
-              <h3 className="text-[10px] font-medium tracking-[0.08em] text-white/55 uppercase">
+              <h3 className="text-[10px] font-medium tracking-[0.08em] text-black uppercase">
                 Contact
               </h3>
-              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-white/80">
+              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-black">
                 <li>
-                  <a href="mailto:info@sayyar.bh" className="transition-colors hover:text-white">
+                  <a href="mailto:info@sayyar.bh" className="transition-opacity hover:opacity-60">
                     info@sayyar.bh
                   </a>
                 </li>
-                <li className="text-white/65">P.O. Box 549, Manama, Kingdom of Bahrain</li>
+                <li>P.O. Box 549, Manama, Kingdom of Bahrain</li>
                 <li className="tabular-nums">
-                  <a href="tel:+97317290111" className="transition-colors hover:text-white">
+                  <a href="tel:+97317290111" className="transition-opacity hover:opacity-60">
                     +973 17290111
                   </a>
                 </li>
@@ -1054,7 +1053,7 @@ export function Option3Lar42() {
                   <button
                     type="button"
                     onClick={() => openModal({ type: 'offices', id: 'qatar' })}
-                    className="cursor-pointer transition-colors hover:text-white"
+                    className="cursor-pointer transition-opacity hover:opacity-60"
                   >
                     Qatar Office
                   </button>
@@ -1063,7 +1062,7 @@ export function Option3Lar42() {
                   <button
                     type="button"
                     onClick={() => openModal({ type: 'offices', id: 'saudi-arabia' })}
-                    className="cursor-pointer transition-colors hover:text-white"
+                    className="cursor-pointer transition-opacity hover:opacity-60"
                   >
                     Saudi Arabia Office
                   </button>
@@ -1072,17 +1071,17 @@ export function Option3Lar42() {
             </div>
 
             <div>
-              <h3 className="text-[10px] font-medium tracking-[0.08em] text-white/55 uppercase">
+              <h3 className="text-[10px] font-medium tracking-[0.08em] text-black uppercase">
                 Company
               </h3>
-              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-white/80">
+              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-black">
                 <li>Sayyar Trading Agencies W.L.L.</li>
-                <li className="text-white/65">Established 1978</li>
+                <li>Established 1978</li>
                 <li>
                   <button
                     type="button"
                     onClick={() => openModal({ type: 'offices', id: 'bahrain' })}
-                    className="cursor-pointer transition-colors hover:text-white"
+                    className="cursor-pointer transition-opacity hover:opacity-60"
                   >
                     Regional Directory
                   </button>
@@ -1092,7 +1091,7 @@ export function Option3Lar42() {
           </div>
 
           {/* Slim Bottom Copyright Strip */}
-          <div className="flex flex-col items-start justify-between gap-3 border-t border-white/12 pt-6 text-[10px] font-normal tracking-[0.06em] text-white/55 uppercase sm:flex-row sm:items-center">
+          <div className="flex flex-col items-start justify-between gap-3 border-t border-black/15 pt-6 text-[10px] font-normal tracking-[0.06em] text-black uppercase sm:flex-row sm:items-center">
             <span>© 2026 Sayyar Trading Agencies. All rights reserved.</span>
             <span>Kingdom of Bahrain · Est. 1978</span>
           </div>
