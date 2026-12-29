@@ -24,9 +24,9 @@ export default function App() {
         )}
       </div>
 
-      {/* Discrete live design switcher so Option 1, Option 2, and Option 3 can be compared seamlessly */}
+      {/* Discrete live design switcher — centered on mobile, bottom-right on desktop */}
       <div
-        className="fixed bottom-4 right-4 z-40 flex items-center gap-1 border border-white/20 bg-[#061a33]/92 p-1 text-[11px] font-medium tracking-[0.08em] text-white shadow-xl backdrop-blur-md"
+        className="fixed bottom-3 left-1/2 z-40 flex -translate-x-1/2 items-center gap-1 border border-white/20 bg-[#061a33]/92 p-1 text-[11px] font-medium tracking-[0.06em] text-white shadow-xl backdrop-blur-md sm:bottom-4 sm:left-auto sm:right-4 sm:translate-x-0 sm:tracking-[0.08em]"
         role="group"
         aria-label="Homepage design options"
       >
@@ -41,7 +41,7 @@ export default function App() {
             key={item.id}
             type="button"
             onClick={() => setOption(item.id)}
-            className={`cursor-pointer whitespace-nowrap px-3.5 py-1.5 transition-colors ${
+            className={`cursor-pointer whitespace-nowrap px-3 py-1.5 transition-colors sm:px-3.5 ${
               option === item.id
                 ? 'bg-white text-[#002a5c]'
                 : 'text-white/80 hover:text-white'

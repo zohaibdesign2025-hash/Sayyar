@@ -1,6 +1,7 @@
 import { FormEvent, useEffect, useState } from 'react';
 import { ArrowRight, ChevronDown, Menu, X } from 'lucide-react';
 import { EditorialModal } from './EditorialModal';
+import { FooterAccordion } from './FooterAccordion';
 import { Reveal } from './Reveal';
 import type { ModalKind } from './Header';
 import {
@@ -205,10 +206,10 @@ export function Option3Lar42() {
         className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
           scrolled
             ? 'border-b border-white/12 bg-[#041122]/94 py-3 backdrop-blur-md'
-            : 'bg-gradient-to-b from-[#041122]/75 via-[#041122]/25 to-transparent py-5'
+            : 'bg-gradient-to-b from-[#041122]/75 via-[#041122]/25 to-transparent py-4 md:py-5'
         }`}
       >
-        <div className="mx-auto grid w-full max-w-[1440px] grid-cols-3 items-center px-6 md:px-10 lg:px-12">
+        <div className="mx-auto grid w-full max-w-[1440px] grid-cols-3 items-center px-4 sm:px-6 md:px-10 lg:px-12">
           {/* Left Navigation Cluster */}
           <nav aria-label="Primary navigation" className="hidden items-center gap-6 lg:flex">
             <div
@@ -278,7 +279,7 @@ export function Option3Lar42() {
               type="button"
               onClick={() => setDrawerOpen(true)}
               aria-label="Open navigation menu"
-              className="flex h-9 w-9 cursor-pointer items-center justify-center text-white transition-opacity hover:opacity-75"
+              className="flex h-10 w-10 cursor-pointer items-center justify-center text-white transition-opacity hover:opacity-75"
             >
               <Menu className="h-5 w-5" strokeWidth={1.3} />
             </button>
@@ -300,14 +301,14 @@ export function Option3Lar42() {
                 alt="Sayyar Trading Agencies"
                 referrerPolicy="no-referrer"
                 className={`w-auto object-contain transition-all duration-200 ${
-                  scrolled ? 'h-8 md:h-9' : 'h-9 md:h-11'
+                  scrolled ? 'h-8 md:h-9' : 'h-8 sm:h-9 md:h-11'
                 }`}
               />
             </a>
           </div>
 
           {/* Right Action Cluster */}
-          <div className="flex items-center justify-end gap-5">
+          <div className="flex items-center justify-end gap-3 sm:gap-5">
             <button
               type="button"
               onClick={() => openModal({ type: 'careers' })}
@@ -325,7 +326,7 @@ export function Option3Lar42() {
             <button
               type="button"
               onClick={() => openModal({ type: 'brochure' })}
-              className="group inline-flex cursor-pointer items-center gap-3 whitespace-nowrap border border-white/50 bg-[#041122]/35 px-4 py-2 text-[12px] font-normal tracking-[-0.01em] text-white transition-colors hover:border-white hover:bg-white hover:text-[#041122]"
+              className="group inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 whitespace-nowrap border border-white/50 bg-[#041122]/35 px-3 py-1.5 text-[11px] font-normal tracking-[-0.01em] text-white transition-colors hover:border-white hover:bg-white hover:text-[#041122] sm:gap-3 sm:px-4 sm:py-2 sm:text-[12px]"
             >
               <span>Brochure</span>
               <ArrowRight
@@ -393,7 +394,7 @@ export function Option3Lar42() {
         ================================================================ */}
         <section
           id="opt3-hero"
-          className="relative flex min-h-[680px] h-[94svh] max-h-[960px] w-full flex-col justify-center overflow-hidden bg-[#041122] px-6 pt-28 pb-16 md:px-12 lg:px-16"
+          className="relative flex min-h-[580px] h-[90svh] sm:h-[94svh] max-h-[960px] w-full flex-col justify-center overflow-hidden bg-[#1d436e] px-5 pt-28 pb-14 sm:px-8 md:px-12 lg:px-16"
         >
           <img
             src={HERITAGE_IMAGE}
@@ -403,10 +404,10 @@ export function Option3Lar42() {
             fetchPriority="high"
             className="animate-ken-burns absolute inset-0 h-full w-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#041122]/65 via-[#061a33]/48 to-[#081e38]/95" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#0d2744]/48 via-[#16365c]/34 to-[#1d436e]/88" />
 
           <div className="relative z-10 mx-auto w-full max-w-[1360px]">
-            <h1 className="font-lar42-display text-white text-[clamp(3.6rem,8.1vw,7.6rem)] font-normal leading-[0.9] tracking-[-0.02em]">
+            <h1 className="font-lar42-display text-white text-[clamp(2.45rem,8.1vw,7.6rem)] font-normal leading-[0.94] tracking-[-0.02em] sm:leading-[0.9]">
               <span className="animate-fade-up block">Specialized solutions</span>
               <span
                 style={{ animationDelay: '110ms' }}
@@ -446,14 +447,14 @@ export function Option3Lar42() {
         ================================================================ */}
         <section
           id="opt3-projects"
-          className="relative w-full overflow-hidden bg-[#081e38] py-20 text-white md:py-28"
+          className="relative w-full overflow-hidden bg-[#1d436e] py-16 text-white md:py-28"
         >
-          <TopoBackdrop stroke="rgba(255,255,255,0.055)" />
+          <TopoBackdrop stroke="rgba(255,255,255,0.075)" />
 
-          <div className="relative z-10 mx-auto max-w-[1360px] px-6 md:px-12 lg:px-16">
+          <div className="relative z-10 mx-auto max-w-[1360px] px-5 sm:px-8 md:px-12 lg:px-16">
             {/* Heading Row */}
-            <Reveal className="flex flex-col justify-between gap-6 pb-12 sm:flex-row sm:items-end md:pb-16">
-              <h2 className="font-lar42-display text-[clamp(2.85rem,5.2vw,4.75rem)] font-normal leading-[0.93] tracking-[-0.02em] text-white">
+            <Reveal className="flex flex-col justify-between gap-5 pb-10 sm:flex-row sm:items-end md:pb-16">
+              <h2 className="font-lar42-display text-[clamp(2.35rem,5.2vw,4.75rem)] font-normal leading-[0.95] tracking-[-0.02em] text-white sm:leading-[0.93]">
                 Our Landmark Projects
                 <br />
                 in Bahrain
@@ -472,16 +473,16 @@ export function Option3Lar42() {
             </Reveal>
 
             {/* Alternating Asymmetric Rows */}
-            <div className="space-y-20 md:space-y-28">
+            <div className="space-y-12 md:space-y-28">
               {featuredProjects.map((item) => (
                 <div
                   key={item.project.id}
-                  className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-8"
+                  className="grid grid-cols-1 items-center gap-6 lg:grid-cols-12 lg:gap-8"
                 >
                   {/* Large Feature Image */}
                   <Reveal
                     variant="scale"
-                    className={`overflow-hidden bg-[#041122] ${
+                    className={`overflow-hidden bg-[#153356] ${
                       item.reverse ? 'lg:col-span-7 lg:col-start-6 lg:order-2' : 'lg:col-span-7'
                     }`}
                   >
@@ -509,7 +510,7 @@ export function Option3Lar42() {
                         : 'lg:col-span-4 lg:col-start-9'
                     }`}
                   >
-                    <div className="overflow-hidden bg-[#041122]">
+                    <div className="overflow-hidden bg-[#153356]">
                       <img
                         src={item.thumbImage}
                         alt={`${item.project.shortTitle} interior detail`}
@@ -555,13 +556,13 @@ export function Option3Lar42() {
         ================================================================ */}
         <section
           id="opt3-about"
-          className="relative w-full overflow-hidden bg-[#f3f5f8] py-20 text-[#0c1d33] md:py-28"
+          className="relative w-full overflow-hidden bg-[#f3f5f8] py-16 text-[#0c1d33] md:py-28"
         >
           <TopoBackdrop stroke="rgba(0,42,92,0.06)" />
 
-          <div className="relative z-10 mx-auto max-w-[1360px] px-6 md:px-12 lg:px-16">
+          <div className="relative z-10 mx-auto max-w-[1360px] px-5 sm:px-8 md:px-12 lg:px-16">
             <Reveal>
-              <h2 className="font-lar42-display text-[clamp(3.2rem,5.9vw,5.4rem)] font-normal leading-[0.91] tracking-[-0.02em] text-[#061a33]">
+              <h2 className="font-lar42-display text-[clamp(2.55rem,5.9vw,5.4rem)] font-normal leading-[0.93] tracking-[-0.02em] text-[#061a33] sm:leading-[0.91]">
                 Discover
                 <br />
                 who we are
@@ -569,7 +570,7 @@ export function Option3Lar42() {
             </Reveal>
 
             {/* Asymmetric 3-piece editorial composition */}
-            <div className="mt-12 grid grid-cols-1 gap-10 lg:mt-16 lg:grid-cols-12 lg:items-start">
+            <div className="mt-10 grid grid-cols-1 gap-8 lg:mt-16 lg:grid-cols-12 lg:items-start lg:gap-10">
               {/* Left Tall Portrait */}
               <Reveal variant="scale" className="lg:col-span-4">
                 <div className="overflow-hidden bg-[#e3e8ee]">
@@ -577,23 +578,23 @@ export function Option3Lar42() {
                     src={DIVISIONS[1].image}
                     alt="Sayyar natural marble and stone craftsmanship"
                     referrerPolicy="no-referrer"
-                    className="aspect-[3/4] w-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-105"
+                    className="aspect-[4/5] w-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-105 lg:aspect-[3/4]"
                   />
                 </div>
               </Reveal>
 
               {/* Center Editorial Prose */}
               <Reveal delay={100} className="lg:col-span-4 lg:px-6 lg:pt-8">
-                <p className="text-[13px] font-normal leading-[1.58] tracking-[-0.005em] text-[#3c4550]">
+                <p className="text-[13.5px] font-normal leading-[1.6] tracking-[-0.005em] text-[#3c4550] sm:text-[13px]">
                   {PROFILE_PARAGRAPHS[0]} {PROFILE_PARAGRAPHS[1]}
                 </p>
-                <p className="mt-5 text-[13px] font-normal leading-[1.58] tracking-[-0.005em] text-[#3c4550]">
+                <p className="mt-4 text-[13.5px] font-normal leading-[1.6] tracking-[-0.005em] text-[#3c4550] sm:mt-5 sm:text-[13px]">
                   {PROFILE_PARAGRAPHS[2]} {PROFILE_PARAGRAPHS[4]}
                 </p>
                 <button
                   type="button"
                   onClick={() => openModal({ type: 'profile', section: 'profile' })}
-                  className="group mt-7 inline-flex cursor-pointer items-center gap-3 border-b border-[#061a33]/55 pb-1 text-[12px] font-medium tracking-[-0.01em] text-[#061a33] transition-colors hover:border-[#002a5c] hover:text-[#002a5c]"
+                  className="group mt-6 inline-flex min-h-[40px] cursor-pointer items-center gap-3 border-b border-[#061a33]/55 pb-1 text-[12px] font-medium tracking-[-0.01em] text-[#061a33] transition-colors hover:border-[#002a5c] hover:text-[#002a5c] sm:mt-7"
                 >
                   <span>Meet Sayyar</span>
                   <ArrowRight
@@ -610,19 +611,19 @@ export function Option3Lar42() {
                     src={PROJECTS[2].image}
                     alt="Luxury hospitality interior environment"
                     referrerPolicy="no-referrer"
-                    className="aspect-[4/5] w-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-105"
+                    className="aspect-[4/3] w-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-105 lg:aspect-[4/5]"
                   />
                 </div>
               </Reveal>
             </div>
 
             {/* Section 4: Two Equal Side-by-Side Overlay Cards */}
-            <div className="mt-20 grid grid-cols-1 gap-6 md:mt-28 md:grid-cols-2">
+            <div className="mt-14 grid grid-cols-1 gap-5 md:mt-28 md:grid-cols-2 md:gap-6">
               <Reveal>
                 <button
                   type="button"
                   onClick={() => openModal({ type: 'divisions', id: 'general-trading-retail' })}
-                  className="group relative block aspect-[10/9] w-full cursor-pointer overflow-hidden bg-[#061a33] text-left"
+                  className="group relative block aspect-[4/3] w-full cursor-pointer overflow-hidden bg-[#061a33] text-left sm:aspect-[10/9]"
                 >
                   <img
                     src={HERO_SLIDES[0].image}
@@ -631,14 +632,14 @@ export function Option3Lar42() {
                     className="h-full w-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#041122]/88 via-[#041122]/22 to-transparent" />
-                  <div className="absolute inset-x-0 bottom-0 p-7 text-white md:p-9">
+                  <div className="absolute inset-x-0 bottom-0 p-5 text-white sm:p-7 md:p-9">
                     <p className="text-[10px] font-medium tracking-[0.1em] text-white/80 uppercase">
                       Trading · Retail
                     </p>
-                    <h3 className="font-lar42-display mt-2 text-[clamp(2.2rem,3.4vw,3.1rem)] font-normal leading-[1.02] tracking-[-0.015em]">
+                    <h3 className="font-lar42-display mt-1.5 text-[clamp(1.85rem,3.4vw,3.1rem)] font-normal leading-[1.03] tracking-[-0.015em] sm:mt-2">
                       Find your finish.
                     </h3>
-                    <p className="mt-2 max-w-sm text-[12.5px] font-normal tracking-[-0.005em] text-white/85">
+                    <p className="mt-1.5 max-w-sm text-[12px] font-normal tracking-[-0.005em] text-white/85 sm:mt-2 sm:text-[12.5px]">
                       Explore international sanitary ware, kitchens, tiles, and stone collections.
                     </p>
                   </div>
@@ -649,7 +650,7 @@ export function Option3Lar42() {
                 <button
                   type="button"
                   onClick={() => openModal({ type: 'brands' })}
-                  className="group relative block aspect-[10/9] w-full cursor-pointer overflow-hidden bg-[#061a33] text-left"
+                  className="group relative block aspect-[4/3] w-full cursor-pointer overflow-hidden bg-[#061a33] text-left sm:aspect-[10/9]"
                 >
                   <img
                     src={DIVISIONS[2].image}
@@ -658,14 +659,14 @@ export function Option3Lar42() {
                     className="h-full w-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#041122]/88 via-[#041122]/22 to-transparent" />
-                  <div className="absolute inset-x-0 bottom-0 p-7 text-white md:p-9">
+                  <div className="absolute inset-x-0 bottom-0 p-5 text-white sm:p-7 md:p-9">
                     <p className="text-[10px] font-medium tracking-[0.1em] text-white/80 uppercase">
                       Brands · Hospitality
                     </p>
-                    <h3 className="font-lar42-display mt-2 text-[clamp(2.2rem,3.4vw,3.1rem)] font-normal leading-[1.02] tracking-[-0.015em]">
+                    <h3 className="font-lar42-display mt-1.5 text-[clamp(1.85rem,3.4vw,3.1rem)] font-normal leading-[1.03] tracking-[-0.015em] sm:mt-2">
                       Global houses, local trust.
                     </h3>
-                    <p className="mt-2 max-w-sm text-[12.5px] font-normal tracking-[-0.005em] text-white/85">
+                    <p className="mt-1.5 max-w-sm text-[12px] font-normal tracking-[-0.005em] text-white/85 sm:mt-2 sm:text-[12.5px]">
                       Discover 19 renowned international brands represented across the GCC.
                     </p>
                   </div>
@@ -681,33 +682,39 @@ export function Option3Lar42() {
         ================================================================ */}
         <section
           id="opt3-regions"
-          className="relative w-full overflow-hidden bg-[#3a5270] py-20 text-white md:py-28"
+          className="relative w-full overflow-hidden bg-[#3a5270] py-16 text-white md:py-28"
         >
-          <div className="mx-auto max-w-[1360px] px-6 md:px-12 lg:px-16">
+          <div className="mx-auto max-w-[1360px] px-5 sm:px-8 md:px-12 lg:px-16">
             <Reveal>
-              <h2 className="font-lar42-display text-[clamp(3.6rem,7.6vw,7.1rem)] font-normal leading-[0.89] tracking-[-0.025em] text-white">
+              <h2 className="font-lar42-display text-[clamp(2.65rem,7.6vw,7.1rem)] font-normal leading-[0.92] tracking-[-0.025em] text-white sm:leading-[0.89]">
                 Bahrain is our
                 <br />
                 starting point.
               </h2>
 
-              <div className="mt-10 grid grid-cols-1 items-end gap-8 md:mt-14 md:grid-cols-12">
+              <div className="mt-8 grid grid-cols-1 items-end gap-6 md:mt-14 md:grid-cols-12 md:gap-8">
                 <div className="hidden h-px w-full bg-white/30 md:col-span-5 md:block" />
-                <p className="font-lar42-display text-[clamp(1.65rem,2.5vw,2.3rem)] font-normal leading-[1.14] tracking-[-0.01em] text-white/95 md:col-span-6 md:col-start-7">
+                <p className="font-lar42-display text-[clamp(1.45rem,2.5vw,2.3rem)] font-normal leading-[1.16] tracking-[-0.01em] text-white/95 md:col-span-6 md:col-start-7">
                   Craft, architecture, light. Private residences, five-star hospitality, and
                   national landmarks across the Gulf.
                 </p>
               </div>
             </Reveal>
 
-            {/* 3 Numbered Regional Office Cards (horizontal scroll friendly) */}
-            <div className="no-scrollbar mt-14 flex gap-6 overflow-x-auto pb-2 md:mt-16">
+            {/* 3 Numbered Regional Office Cards (smooth edge-to-edge snap scroller on mobile) */}
+            <div className="mt-8 flex items-center justify-between text-[10px] font-medium tracking-[0.14em] text-white/65 uppercase lg:hidden">
+              <span>01 — 03</span>
+              <span className="inline-flex items-center gap-1.5">
+                Swipe <ArrowRight className="h-3 w-3" strokeWidth={1.6} />
+              </span>
+            </div>
+            <div className="mobile-scroller no-scrollbar -mx-5 mt-3 flex gap-4 overflow-x-auto px-5 pb-3 scroll-px-5 sm:mx-0 sm:gap-6 sm:px-0 sm:scroll-px-0 md:mt-16 lg:mt-16">
               {regionalCards.map((item) => (
                 <button
                   key={item.office.id}
                   type="button"
                   onClick={() => openModal({ type: 'offices', id: item.office.id })}
-                  className="group w-[300px] shrink-0 cursor-pointer text-left sm:w-[340px] lg:w-[calc(33.333%-16px)]"
+                  className="group w-[80vw] max-w-[320px] shrink-0 snap-start cursor-pointer text-left sm:w-[340px] sm:max-w-none lg:w-[calc(33.333%-16px)]"
                 >
                   <div className="overflow-hidden bg-[#061a33]">
                     <img
@@ -734,7 +741,7 @@ export function Option3Lar42() {
               ))}
             </div>
 
-            <div className="mt-10 flex justify-end">
+            <div className="mt-8 flex justify-start md:mt-10 md:justify-end">
               <p className="max-w-xs text-[12px] font-normal leading-[1.55] tracking-[-0.005em] text-white/85">
                 Our offices are part of that journey — serving private and public sector clients
                 across Bahrain, Qatar, and Saudi Arabia.
@@ -747,18 +754,18 @@ export function Option3Lar42() {
             SECTION 6: ALABASTER TWO-CARD SHOWCASE
             (mirrors LAR42 "Nuestros próximos hoteles.")
         ================================================================ */}
-        <section className="relative w-full overflow-hidden bg-[#f3f5f8] py-20 text-[#061a33] md:py-28">
-          <div className="mx-auto max-w-[1360px] px-6 md:px-12 lg:px-16">
+        <section className="relative w-full overflow-hidden bg-[#f3f5f8] py-16 text-[#061a33] md:py-28">
+          <div className="mx-auto max-w-[1360px] px-5 sm:px-8 md:px-12 lg:px-16">
             <Reveal>
-              <h2 className="font-lar42-display text-[clamp(2.85rem,5.2vw,4.75rem)] font-normal leading-[0.95] tracking-[-0.02em] text-[#061a33]">
+              <h2 className="font-lar42-display text-[clamp(2.4rem,5.2vw,4.75rem)] font-normal leading-[0.96] tracking-[-0.02em] text-[#061a33]">
                 Our specialized divisions.
               </h2>
-              <p className="mt-4 max-w-xs text-[12.5px] font-normal leading-[1.52] tracking-[-0.005em] text-[#455364]">
+              <p className="mt-3 max-w-xs text-[12.5px] font-normal leading-[1.52] tracking-[-0.005em] text-[#455364] sm:mt-4">
                 Fabrication, hospitality, retail, and engineering supply rooted in Bahrain.
               </p>
             </Reveal>
 
-            <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+            <div className="mt-8 grid grid-cols-1 gap-5 sm:mt-10 md:grid-cols-2 md:gap-6">
               {[
                 {
                   division: DIVISIONS[1],
@@ -777,7 +784,7 @@ export function Option3Lar42() {
                   <button
                     type="button"
                     onClick={() => openModal({ type: 'divisions', id: card.division.id })}
-                    className="group relative block aspect-[16/11] w-full cursor-pointer overflow-hidden bg-[#061a33] text-left"
+                    className="group relative block aspect-[4/3] w-full cursor-pointer overflow-hidden bg-[#061a33] text-left sm:aspect-[16/11]"
                   >
                     <img
                       src={card.division.image}
@@ -786,14 +793,14 @@ export function Option3Lar42() {
                       className="h-full w-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#041122]/88 via-[#041122]/25 to-transparent" />
-                    <div className="absolute inset-x-0 bottom-0 p-6 text-white md:p-8">
-                      <h3 className="font-lar42-display text-[clamp(1.9rem,2.75vw,2.5rem)] font-normal leading-[1.03] tracking-[-0.015em]">
+                    <div className="absolute inset-x-0 bottom-0 p-5 text-white sm:p-6 md:p-8">
+                      <h3 className="font-lar42-display text-[clamp(1.75rem,2.75vw,2.5rem)] font-normal leading-[1.03] tracking-[-0.015em]">
                         {card.label}
                       </h3>
                       <p className="mt-1 text-[10px] font-medium tracking-[0.08em] text-white/75 uppercase">
                         {card.kicker}
                       </p>
-                      <p className="mt-2 text-[12px] font-normal tracking-[-0.005em] text-white/85">
+                      <p className="mt-1.5 text-[12px] font-normal tracking-[-0.005em] text-white/85 sm:mt-2">
                         {card.desc}
                       </p>
                     </div>
@@ -810,25 +817,25 @@ export function Option3Lar42() {
         ================================================================ */}
         <section className="grid w-full grid-cols-1 bg-[#081e38] text-white lg:grid-cols-12">
           {/* Left Navy Content Block */}
-          <div className="flex flex-col justify-between px-6 py-20 md:px-12 lg:col-span-5 lg:px-16 lg:py-24">
+          <div className="flex flex-col justify-between px-5 py-14 sm:px-8 md:px-12 lg:col-span-5 lg:px-16 lg:py-24">
             <Reveal>
-              <h2 className="font-lar42-display text-[clamp(2.7rem,4.6vw,4.35rem)] font-normal leading-[0.94] tracking-[-0.02em] text-white">
+              <h2 className="font-lar42-display text-[clamp(2.45rem,4.6vw,4.35rem)] font-normal leading-[0.95] tracking-[-0.02em] text-white">
                 Planning a
                 <br />
                 landmark project?
               </h2>
-              <p className="mt-6 max-w-sm text-[13px] font-normal leading-[1.56] tracking-[-0.005em] text-white/85">
+              <p className="mt-5 max-w-sm text-[13px] font-normal leading-[1.56] tracking-[-0.005em] text-white/85 sm:mt-6">
                 We partner with developers, architects, and hospitality teams across the GCC to
                 specify, fabricate, and deliver enduring interior finishing solutions.
               </p>
 
-              <div className="mt-10 divide-y divide-white/15 border-y border-white/15">
+              <div className="mt-8 divide-y divide-white/15 border-y border-white/15 sm:mt-10">
                 {[
                   { n: '01', text: 'Brand & specification advisory' },
                   { n: '02', text: 'Custom fabrication & installation' },
                   { n: '03', text: 'Regional delivery & after-sales care' },
                 ].map((row) => (
-                  <div key={row.n} className="flex items-center gap-8 py-4 text-[12px]">
+                  <div key={row.n} className="flex items-center gap-6 py-4 text-[12px] sm:gap-8">
                     <span className="text-[11px] font-normal text-white/60 tabular-nums">
                       {row.n}
                     </span>
@@ -840,11 +847,11 @@ export function Option3Lar42() {
               </div>
             </Reveal>
 
-            <div className="mt-10">
+            <div className="mt-8 sm:mt-10">
               <button
                 type="button"
                 onClick={() => openModal({ type: 'offices', id: 'bahrain' })}
-                className="group inline-flex cursor-pointer items-center gap-4 bg-[#f3f5f8] px-5 py-3 text-[11.5px] font-medium tracking-[-0.01em] text-[#061a33] transition-colors hover:bg-white"
+                className="group inline-flex min-h-[44px] cursor-pointer items-center gap-4 bg-[#f3f5f8] px-5 py-3 text-[11.5px] font-medium tracking-[-0.01em] text-[#061a33] transition-colors hover:bg-white"
               >
                 <span>Let&apos;s talk about your project</span>
                 <ArrowRight
@@ -856,7 +863,7 @@ export function Option3Lar42() {
           </div>
 
           {/* Right Edge-to-Edge Architectural Photo */}
-          <div className="relative min-h-[400px] overflow-hidden bg-[#041122] lg:col-span-7 lg:min-h-[580px]">
+          <div className="relative min-h-[280px] overflow-hidden bg-[#041122] sm:min-h-[400px] lg:col-span-7 lg:min-h-[580px]">
             <img
               src={HERO_SLIDES[2].image}
               alt="Bahrain World Trade Center commercial landmark towers"
@@ -871,11 +878,11 @@ export function Option3Lar42() {
           SECTION 8: EDITORIAL FOOTER (White background, black text)
       ================================================================ */}
       <footer className="w-full bg-white text-black">
-        <div className="mx-auto max-w-[1360px] px-6 py-20 md:px-12 lg:px-16">
+        <div className="mx-auto max-w-[1360px] px-5 pt-16 pb-20 sm:px-8 md:px-12 md:py-20 lg:px-16">
           {/* Top Newsletter Row */}
-          <div className="grid grid-cols-1 items-end gap-10 border-b border-black/15 pb-16 lg:grid-cols-12">
+          <div className="grid grid-cols-1 items-end gap-8 border-b border-black/15 pb-12 md:gap-10 md:pb-16 lg:grid-cols-12">
             <div className="lg:col-span-6">
-              <h2 className="font-lar42-display text-[clamp(2.9rem,4.9vw,4.55rem)] font-normal leading-[0.92] tracking-[-0.02em] text-black">
+              <h2 className="font-lar42-display text-[clamp(2.55rem,4.9vw,4.55rem)] font-normal leading-[0.92] tracking-[-0.02em] text-black">
                 Stay
                 <br />
                 informed
@@ -900,11 +907,11 @@ export function Option3Lar42() {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Your email address"
                   aria-label="Your email address"
-                  className="w-full bg-transparent text-[12.5px] font-normal text-black placeholder:text-black/50 outline-none"
+                  className="min-h-[36px] w-full bg-transparent text-[13px] font-normal text-black placeholder:text-black/50 outline-none sm:text-[12.5px]"
                 />
                 <button
                   type="submit"
-                  className="inline-flex shrink-0 cursor-pointer items-center gap-2 whitespace-nowrap text-[11.5px] font-medium tracking-[-0.01em] text-black transition-opacity hover:opacity-60"
+                  className="inline-flex min-h-[36px] shrink-0 cursor-pointer items-center gap-2 whitespace-nowrap text-[11.5px] font-medium tracking-[-0.01em] text-black transition-opacity hover:opacity-60"
                 >
                   <span>Subscribe</span>
                   <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.3} />
@@ -922,13 +929,14 @@ export function Option3Lar42() {
             </div>
           </div>
 
-          {/* 4-Column Sitemap Directory */}
-          <div className="grid grid-cols-2 gap-10 py-14 sm:grid-cols-4">
-            <div>
-              <h3 className="text-[10px] font-medium tracking-[0.08em] text-black uppercase">
-                Explore
-              </h3>
-              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-black">
+          {/* 4-Column Sitemap Directory — Collapsible + / − accordions on mobile */}
+          <div className="grid grid-cols-1 pb-6 pt-0 md:grid-cols-4 md:gap-10 md:py-14">
+            <FooterAccordion
+              title="Explore"
+              theme="light-black"
+              headingClassName="text-[10px] font-medium tracking-[0.08em] text-black uppercase"
+            >
+              <ul className="space-y-2.5 text-[12px] font-normal leading-[1.6] text-black md:mt-4 md:space-y-2 md:text-[11.5px]">
                 <li>
                   <button
                     type="button"
@@ -993,51 +1001,59 @@ export function Option3Lar42() {
                   </button>
                 </li>
               </ul>
-            </div>
+            </FooterAccordion>
 
             <div>
-              <h3 className="text-[10px] font-medium tracking-[0.08em] text-black uppercase">
-                Divisions
-              </h3>
-              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-black">
-                {DIVISIONS.map((d) => (
-                  <li key={d.id}>
-                    <button
-                      type="button"
-                      onClick={() => openModal({ type: 'divisions', id: d.id })}
-                      className="cursor-pointer text-left transition-opacity hover:opacity-60"
-                    >
-                      {d.title
-                        .toLowerCase()
-                        .replace(/\b\w/g, (c) => c.toUpperCase())}
-                    </button>
-                  </li>
-                ))}
-              </ul>
+              <FooterAccordion
+                title="Divisions"
+                theme="light-black"
+                headingClassName="text-[10px] font-medium tracking-[0.08em] text-black uppercase"
+              >
+                <ul className="space-y-2.5 text-[12px] font-normal leading-[1.6] text-black md:mt-4 md:space-y-2 md:text-[11.5px]">
+                  {DIVISIONS.map((d) => (
+                    <li key={d.id}>
+                      <button
+                        type="button"
+                        onClick={() => openModal({ type: 'divisions', id: d.id })}
+                        className="cursor-pointer text-left transition-opacity hover:opacity-60"
+                      >
+                        {d.title
+                          .toLowerCase()
+                          .replace(/\b\w/g, (c) => c.toUpperCase())}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </FooterAccordion>
 
-              <h3 className="mt-8 text-[10px] font-medium tracking-[0.08em] text-black uppercase">
-                Projects
-              </h3>
-              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-black">
-                {PROJECTS.slice(0, 3).map((p) => (
-                  <li key={p.id}>
-                    <button
-                      type="button"
-                      onClick={() => openModal({ type: 'project', id: p.id })}
-                      className="cursor-pointer text-left transition-opacity hover:opacity-60"
-                    >
-                      {p.shortTitle}
-                    </button>
-                  </li>
-                ))}
-              </ul>
+              <FooterAccordion
+                title="Projects"
+                theme="light-black"
+                className="md:mt-8"
+                headingClassName="text-[10px] font-medium tracking-[0.08em] text-black uppercase"
+              >
+                <ul className="space-y-2.5 text-[12px] font-normal leading-[1.6] text-black md:mt-4 md:space-y-2 md:text-[11.5px]">
+                  {PROJECTS.slice(0, 3).map((p) => (
+                    <li key={p.id}>
+                      <button
+                        type="button"
+                        onClick={() => openModal({ type: 'project', id: p.id })}
+                        className="cursor-pointer text-left transition-opacity hover:opacity-60"
+                      >
+                        {p.shortTitle}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </FooterAccordion>
             </div>
 
-            <div>
-              <h3 className="text-[10px] font-medium tracking-[0.08em] text-black uppercase">
-                Contact
-              </h3>
-              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-black">
+            <FooterAccordion
+              title="Contact"
+              theme="light-black"
+              headingClassName="text-[10px] font-medium tracking-[0.08em] text-black uppercase"
+            >
+              <ul className="space-y-2.5 text-[12px] font-normal leading-[1.6] text-black md:mt-4 md:space-y-2 md:text-[11.5px]">
                 <li>
                   <a href="mailto:info@sayyar.bh" className="transition-opacity hover:opacity-60">
                     info@sayyar.bh
@@ -1068,13 +1084,14 @@ export function Option3Lar42() {
                   </button>
                 </li>
               </ul>
-            </div>
+            </FooterAccordion>
 
-            <div>
-              <h3 className="text-[10px] font-medium tracking-[0.08em] text-black uppercase">
-                Company
-              </h3>
-              <ul className="mt-4 space-y-2 text-[11.5px] font-normal leading-[1.6] text-black">
+            <FooterAccordion
+              title="Company"
+              theme="light-black"
+              headingClassName="text-[10px] font-medium tracking-[0.08em] text-black uppercase"
+            >
+              <ul className="space-y-2.5 text-[12px] font-normal leading-[1.6] text-black md:mt-4 md:space-y-2 md:text-[11.5px]">
                 <li>Sayyar Trading Agencies W.L.L.</li>
                 <li>Established 1978</li>
                 <li>
@@ -1087,11 +1104,11 @@ export function Option3Lar42() {
                   </button>
                 </li>
               </ul>
-            </div>
+            </FooterAccordion>
           </div>
 
           {/* Slim Bottom Copyright Strip */}
-          <div className="flex flex-col items-start justify-between gap-3 border-t border-black/15 pt-6 text-[10px] font-normal tracking-[0.06em] text-black uppercase sm:flex-row sm:items-center">
+          <div className="flex flex-col items-start justify-between gap-2 pt-2 text-[10px] font-normal tracking-[0.06em] text-black uppercase md:border-t md:border-black/15 md:pt-6 sm:flex-row sm:items-center sm:gap-3">
             <span>© 2026 Sayyar Trading Agencies. All rights reserved.</span>
             <span>Kingdom of Bahrain · Est. 1978</span>
           </div>

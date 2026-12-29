@@ -10,6 +10,7 @@ import {
 import { Header, type ModalKind } from './Header';
 import { EditorialModal } from './EditorialModal';
 import { Reveal } from './Reveal';
+import { FooterAccordion } from './FooterAccordion';
 import {
   BRANDS,
   DIVISIONS,
@@ -93,7 +94,7 @@ export function Option1Wellington() {
         ================================================================ */}
         <section
           id="hero"
-          className="relative flex h-[92svh] min-h-[620px] max-h-[960px] w-full flex-col justify-end overflow-hidden bg-[#061a33]"
+          className="relative flex h-[90svh] min-h-[560px] max-h-[960px] w-full flex-col justify-end overflow-hidden bg-[#061a33] sm:h-[92svh] sm:min-h-[620px]"
         >
           {/* Cross-fading sharp hero photography with slow Ken Burns motion */}
           {HERO_SLIDES.map((slide, idx) => (
@@ -118,7 +119,7 @@ export function Option1Wellington() {
             type="button"
             onClick={() => setHeroIndex((prev) => (prev + 1) % HERO_SLIDES.length)}
             aria-label={`Advance showcase slide (${heroIndex + 1} of ${HERO_SLIDES.length})`}
-            className="absolute left-1/2 top-[47%] z-10 flex h-20 w-20 -translate-x-1/2 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-white/25 transition-all duration-300 hover:scale-105 hover:border-white/60 md:h-24 md:w-24"
+            className="absolute left-1/2 top-[36%] z-10 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-white/25 transition-all duration-300 hover:scale-105 hover:border-white/60 sm:top-[47%] sm:h-20 sm:w-20 md:h-24 md:w-24"
           >
             <svg className="h-full w-full -rotate-90" viewBox="0 0 100 100" aria-hidden="true">
               <circle
@@ -147,11 +148,11 @@ export function Option1Wellington() {
           </button>
 
           {/* Bottom centered display headline + bottom-right sharp navy CTA */}
-          <div className="relative z-10 mx-auto w-full max-w-[1440px] px-6 pb-12 md:px-12 md:pb-16">
+          <div className="relative z-10 mx-auto w-full max-w-[1440px] px-5 pb-10 sm:px-6 sm:pb-12 md:px-12 md:pb-16">
             <div className="flex flex-col items-center justify-center text-center">
               <h1
                 key={currentHero.id}
-                className="animate-fade-up font-editorial max-w-4xl text-balance text-3xl font-light leading-[1.15] tracking-[0.06em] text-white uppercase sm:text-4xl md:text-[50px]"
+                className="animate-fade-up font-editorial max-w-4xl text-balance text-[24px] font-light leading-[1.16] tracking-[0.06em] text-white uppercase sm:text-4xl md:text-[50px]"
               >
                 {currentHero.titleLine1}
                 <br />
@@ -166,7 +167,7 @@ export function Option1Wellington() {
                   const el = document.getElementById('divisions');
                   if (el) el.scrollIntoView({ behavior: 'smooth' });
                 }}
-                className="cursor-pointer border border-white/65 bg-[#002a5c]/90 px-6 py-2.5 text-[11px] font-medium tracking-[0.1em] text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#143f73]"
+                className="min-h-[44px] cursor-pointer border border-white/65 bg-[#002a5c]/90 px-6 py-2.5 text-[11px] font-medium tracking-[0.1em] text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#143f73]"
               >
                 Explore our divisions
               </button>
@@ -177,19 +178,19 @@ export function Option1Wellington() {
         {/* ================================================================
             SECTION 2: EDITORIAL INTRODUCTION (mirrors Wellington intro)
         ================================================================ */}
-        <section id="about" className="w-full bg-[#f4f5f7] py-20 md:py-24">
-          <div className="mx-auto max-w-[1220px] px-6 md:px-12">
+        <section id="about" className="w-full bg-[#f4f5f7] py-16 md:py-24">
+          <div className="mx-auto max-w-[1220px] px-5 sm:px-6 md:px-12">
             {/* Script eyebrow + extending hairline */}
-            <Reveal className="flex items-center gap-5">
-              <span className="font-calligraphy shrink-0 text-[28px] leading-none text-[#3c5472] md:text-[32px]">
+            <Reveal className="flex flex-wrap items-center gap-3 sm:flex-nowrap sm:gap-5">
+              <span className="font-calligraphy shrink-0 text-[26px] leading-none text-[#3c5472] sm:text-[28px] md:text-[32px]">
                 Sayyar Trading Agencies
               </span>
-              <span className="animate-hairline h-px w-28 bg-[#c8cfd8]" aria-hidden="true" />
+              <span className="animate-hairline h-px w-16 bg-[#c8cfd8] sm:w-28" aria-hidden="true" />
             </Reveal>
 
             {/* Primary serif uppercase display heading */}
             <Reveal delay={90}>
-              <h2 className="font-editorial mt-3 max-w-4xl text-balance text-3xl font-light leading-[1.15] tracking-[0.04em] text-[#002a5c] uppercase md:text-[42px]">
+              <h2 className="font-editorial mt-3 max-w-4xl text-balance text-[26px] font-light leading-[1.16] tracking-[0.04em] text-[#002a5c] uppercase sm:text-3xl md:text-[42px]">
                 A Diversified Business Group Serving Private and Public Sectors
               </h2>
             </Reveal>
@@ -236,12 +237,12 @@ export function Option1Wellington() {
             SECTION 3: DARK NAVY HERITAGE & 4-COLUMN DIVISIONS
             (mirrors Wellington dark olive rooms/cuisine/events/spa band)
         ================================================================ */}
-        <section id="divisions" className="w-full bg-[#061a33] py-20 text-white md:py-24">
-          <div className="mx-auto max-w-[1320px] px-6 md:px-12">
+        <section id="divisions" className="w-full bg-[#061a33] py-16 text-white md:py-24">
+          <div className="mx-auto max-w-[1320px] px-5 sm:px-6 md:px-12">
             {/* Band header row */}
             <Reveal className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
               <div className="max-w-xl">
-                <h2 className="font-editorial text-3xl font-light tracking-[0.06em] text-white uppercase md:text-[42px]">
+                <h2 className="font-editorial text-[26px] font-light tracking-[0.06em] text-white uppercase sm:text-3xl md:text-[42px]">
                   Sayyar Trading Agencies
                 </h2>
                 <p className="drop-cap-light mt-4 text-[13px] leading-[1.85] text-white/85">
@@ -264,9 +265,15 @@ export function Option1Wellington() {
             </Reveal>
           </div>
 
-          {/* Full-width hairline-bordered 4-column grid with exact reference hover reveal */}
-          <div className="mt-14 border-y border-white/15">
-            <div className="grid w-full grid-cols-1 divide-y divide-white/15 sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
+          {/* Full-width hairline-bordered 4-column grid (smooth snap scroller on mobile) */}
+          <div className="mt-10 flex items-center justify-between px-5 text-[10px] font-medium tracking-[0.14em] text-white/65 uppercase sm:hidden">
+            <span>01 — 0{DIVISIONS.length}</span>
+            <span className="inline-flex items-center gap-1.5">
+              Swipe to explore <ArrowRight className="h-3 w-3" strokeWidth={1.6} />
+            </span>
+          </div>
+          <div className="mt-3 border-y border-white/15 sm:mt-14">
+            <div className="mobile-scroller no-scrollbar flex w-full divide-x divide-white/15 overflow-x-auto sm:grid sm:grid-cols-2 sm:divide-x-0 lg:grid-cols-4 lg:divide-x">
               {DIVISIONS.map((division, idx) => (
                 <button
                   key={division.id}
@@ -277,7 +284,7 @@ export function Option1Wellington() {
                     setActiveDivision(idx);
                     setModal({ type: 'divisions', id: division.id });
                   }}
-                  className="group relative flex min-h-[500px] w-full cursor-pointer flex-col items-center justify-between overflow-hidden bg-[#061a33] px-7 py-14 text-center focus:outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-white/60 md:min-h-[540px] md:px-9 md:py-16"
+                  className="group relative flex min-h-[420px] w-[82vw] max-w-[320px] shrink-0 snap-start cursor-pointer flex-col items-center justify-between overflow-hidden bg-[#061a33] px-5 py-12 text-center focus:outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-white/60 sm:min-h-[500px] sm:w-full sm:max-w-none sm:px-7 sm:py-14 md:min-h-[540px] md:px-9 md:py-16"
                 >
                   {/* Full-bleed background photo that smoothly fills the column on hover */}
                   <div
@@ -327,14 +334,14 @@ export function Option1Wellington() {
           </div>
 
           {/* Minimal bottom centered carousel pager */}
-          <div className="mt-8 flex items-center justify-center gap-5 text-[12px] tracking-[0.18em] text-white/80 tabular-nums">
+          <div className="mt-6 flex items-center justify-center gap-4 text-[12px] tracking-[0.18em] text-white/80 tabular-nums sm:mt-8 sm:gap-5">
             <button
               type="button"
               onClick={() =>
                 setActiveDivision((prev) => (prev - 1 + DIVISIONS.length) % DIVISIONS.length)
               }
               aria-label="Previous division"
-              className="cursor-pointer p-1 text-white/70 transition-colors hover:text-white"
+              className="flex h-11 w-11 cursor-pointer items-center justify-center text-white/75 transition-colors hover:text-white"
             >
               <ArrowLeft className="h-4 w-4" strokeWidth={1.2} />
             </button>
@@ -346,7 +353,7 @@ export function Option1Wellington() {
               type="button"
               onClick={() => setActiveDivision((prev) => (prev + 1) % DIVISIONS.length)}
               aria-label="Next division"
-              className="cursor-pointer p-1 text-white/70 transition-colors hover:text-white"
+              className="flex h-11 w-11 cursor-pointer items-center justify-center text-white/75 transition-colors hover:text-white"
             >
               <ArrowRight className="h-4 w-4" strokeWidth={1.2} />
             </button>
@@ -359,7 +366,7 @@ export function Option1Wellington() {
         ================================================================ */}
         <section className="grid w-full grid-cols-1 md:grid-cols-2">
           {/* Left: White framed ultra-sharp Manama showroom photograph */}
-          <div className="flex items-center justify-center bg-[#f4f5f7] p-8 sm:p-12 md:p-16 lg:p-20">
+          <div className="flex items-center justify-center bg-[#f4f5f7] p-6 sm:p-12 md:p-16 lg:p-20">
             <Reveal variant="scale" className="aspect-square w-full max-w-[520px] overflow-hidden bg-[#061a33]">
               <img
                 src={HERITAGE_IMAGE}
@@ -371,13 +378,13 @@ export function Option1Wellington() {
           </div>
 
           {/* Right: Cool architectural stone panel with serif + script display */}
-          <div className="flex items-center bg-[#ebedf0] px-8 py-16 sm:px-14 md:px-16 lg:px-24">
+          <div className="flex items-center bg-[#ebedf0] px-5 py-12 sm:px-14 sm:py-16 md:px-16 lg:px-24">
             <Reveal delay={120} direction="left" className="max-w-md">
-              <h2 className="font-editorial text-4xl font-light leading-[1.08] tracking-[0.04em] text-[#3c5472] uppercase lg:text-[48px]">
+              <h2 className="font-editorial text-[32px] font-light leading-[1.08] tracking-[0.04em] text-[#3c5472] uppercase sm:text-4xl lg:text-[48px]">
                 Discover
                 <br />
                 the Sayyar
-                <span className="font-calligraphy mt-1 block text-[46px] font-normal normal-case leading-[0.85] tracking-normal text-[#002a5c] lg:text-[56px]">
+                <span className="font-calligraphy mt-1 block text-[38px] font-normal normal-case leading-[0.85] tracking-normal text-[#002a5c] sm:text-[46px] lg:text-[56px]">
                   Heritage
                 </span>
               </h2>
@@ -418,7 +425,7 @@ export function Option1Wellington() {
         ================================================================ */}
         <section
           id="projects"
-          className="relative flex min-h-[680px] w-full flex-col justify-between overflow-hidden bg-[#061a33] py-20 text-white md:min-h-[760px] md:py-24"
+          className="relative flex min-h-[580px] w-full flex-col justify-between overflow-hidden bg-[#061a33] py-16 text-white md:min-h-[760px] md:py-24"
         >
           {/* Full-bleed crisp background project photo with gentle Ken Burns motion */}
           {PROJECTS.map((project, idx) => (
@@ -437,8 +444,8 @@ export function Option1Wellington() {
           <div className="absolute inset-0 bg-gradient-to-b from-[#041122]/80 via-[#061a33]/48 to-[#041122]/90" />
 
           {/* Top centered heading */}
-          <Reveal className="relative z-10 mx-auto max-w-3xl px-6 text-center">
-            <h2 className="font-editorial text-2xl font-light leading-[1.2] tracking-[0.1em] text-white uppercase md:text-[34px]">
+          <Reveal className="relative z-10 mx-auto max-w-3xl px-5 text-center sm:px-6">
+            <h2 className="font-editorial text-[22px] font-light leading-[1.2] tracking-[0.1em] text-white uppercase sm:text-2xl md:text-[34px]">
               Landmark Projects in
               <br />
               Bahrain
@@ -446,22 +453,22 @@ export function Option1Wellington() {
           </Reveal>
 
           {/* Lower featured project title + 3-column interactive switcher */}
-          <div className="relative z-10 mx-auto w-full max-w-[1260px] px-6 md:px-12">
+          <div className="relative z-10 mx-auto w-full max-w-[1260px] px-5 sm:px-6 md:px-12">
             <div key={currentProject.id} className="animate-fade-up text-center">
-              <h3 className="font-editorial text-2xl font-light tracking-[0.1em] text-white uppercase md:text-[36px]">
+              <h3 className="font-editorial text-[22px] font-light tracking-[0.08em] text-white uppercase sm:text-2xl sm:tracking-[0.1em] md:text-[36px]">
                 {currentProject.title}
               </h3>
             </div>
 
-            <div className="mt-10 grid grid-cols-1 items-start gap-8 border-t border-white/15 pt-10 md:grid-cols-12 md:gap-10">
+            <div className="mt-8 grid grid-cols-2 items-start gap-6 border-t border-white/15 pt-8 md:mt-10 md:grid-cols-12 md:gap-10 md:pt-10">
               {/* Previous project button */}
-              <div className="flex justify-center md:col-span-3 md:justify-start">
+              <div className="order-2 flex justify-start md:order-1 md:col-span-3">
                 <button
                   type="button"
                   onClick={() =>
                     setProjectIndex((prev) => (prev - 1 + PROJECTS.length) % PROJECTS.length)
                   }
-                  className="group inline-flex cursor-pointer flex-col items-center gap-1.5 text-center text-[11px] font-medium tracking-[0.16em] text-white/85 uppercase transition-colors hover:text-white md:items-start md:text-left"
+                  className="group inline-flex min-h-[44px] cursor-pointer flex-col items-start gap-1.5 text-left text-[11px] font-medium tracking-[0.14em] text-white/85 uppercase transition-colors hover:text-white md:tracking-[0.16em]"
                 >
                   <span>{prevProject.shortTitle}</span>
                   <ArrowLeft
@@ -472,11 +479,11 @@ export function Option1Wellington() {
               </div>
 
               {/* Center editorial description with ornate drop cap */}
-              <div key={`desc-${currentProject.id}`} className="animate-fade-up md:col-span-6">
+              <div key={`desc-${currentProject.id}`} className="animate-fade-up order-1 col-span-2 md:order-2 md:col-span-6">
                 <p className="drop-cap-light text-[13px] leading-[1.85] text-white/90 md:text-[14px]">
                   {currentProject.description}
                 </p>
-                <div className="mt-4 flex flex-wrap items-center justify-center gap-4 text-[11px] tracking-[0.14em] text-white/70 uppercase md:justify-start">
+                <div className="mt-4 flex flex-wrap items-center justify-start gap-3 text-[11px] tracking-[0.14em] text-white/70 uppercase sm:gap-4">
                   <span>{currentProject.location}</span>
                   {currentProject.website && (
                     <>
@@ -488,11 +495,11 @@ export function Option1Wellington() {
               </div>
 
               {/* Next project button */}
-              <div className="flex justify-center md:col-span-3 md:justify-end">
+              <div className="order-3 flex justify-end md:col-span-3">
                 <button
                   type="button"
                   onClick={() => setProjectIndex((prev) => (prev + 1) % PROJECTS.length)}
-                  className="group inline-flex cursor-pointer flex-col items-center gap-1.5 text-center text-[11px] font-medium tracking-[0.16em] text-white/85 uppercase transition-colors hover:text-white md:items-end md:text-right"
+                  className="group inline-flex min-h-[44px] cursor-pointer flex-col items-end gap-1.5 text-right text-[11px] font-medium tracking-[0.14em] text-white/85 uppercase transition-colors hover:text-white md:tracking-[0.16em]"
                 >
                   <span>{nextProject.shortTitle}</span>
                   <ArrowRight
@@ -509,17 +516,17 @@ export function Option1Wellington() {
             SECTION 6: REGIONAL GCC PRESENCE (3 square tiles)
             (mirrors "IN THE PRIME SALAMANCA NEIGHBOURHOOD / Salamanca")
         ================================================================ */}
-        <section id="locations" className="w-full bg-[#f4f5f7] py-20 md:py-28">
-          <div className="mx-auto max-w-[1220px] px-6 md:px-12">
+        <section id="locations" className="w-full bg-[#f4f5f7] py-16 md:py-28">
+          <div className="mx-auto max-w-[1220px] px-5 sm:px-6 md:px-12">
             {/* Centered stacked editorial header */}
             <Reveal className="text-center">
               <p className="text-[11px] font-normal tracking-[0.2em] text-[#566374] uppercase">
                 Sayyar Trading Agencies
               </p>
-              <h2 className="font-editorial mx-auto mt-3 max-w-2xl text-balance text-3xl font-light leading-[1.12] tracking-[0.06em] text-[#3c5472] uppercase md:text-[42px]">
+              <h2 className="font-editorial mx-auto mt-3 max-w-2xl text-balance text-[26px] font-light leading-[1.14] tracking-[0.06em] text-[#3c5472] uppercase sm:text-3xl md:text-[42px]">
                 Across Three Key GCC Markets
               </h2>
-              <p className="font-calligraphy mt-1 text-[44px] leading-none text-[#002a5c] md:text-[54px]">
+              <p className="font-calligraphy mt-1 text-[38px] leading-none text-[#002a5c] sm:text-[44px] md:text-[54px]">
                 Regional
               </p>
             </Reveal>
@@ -545,28 +552,39 @@ export function Option1Wellington() {
                 </button>
               </Reveal>
 
-              <div className="grid grid-cols-1 gap-6 sm:grid-cols-3 lg:col-span-8">
-                {OFFICES.map((office, idx) => (
-                  <Reveal key={office.id} delay={120 + idx * 100}>
-                    <button
-                      type="button"
-                      onClick={() => setModal({ type: 'offices', id: office.id })}
-                      className="group w-full cursor-pointer text-center"
+              <div className="lg:col-span-8">
+                <div className="mb-3 flex items-center justify-end text-[10px] font-medium tracking-[0.14em] text-[#5c6878] uppercase sm:hidden">
+                  <span className="inline-flex items-center gap-1.5">
+                    Swipe <ArrowRight className="h-3 w-3" strokeWidth={1.6} />
+                  </span>
+                </div>
+                <div className="mobile-scroller no-scrollbar -mx-5 flex gap-4 overflow-x-auto px-5 pb-2 scroll-px-5 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-6 sm:px-0 sm:scroll-px-0">
+                  {OFFICES.map((office, idx) => (
+                    <Reveal
+                      key={office.id}
+                      delay={120 + idx * 100}
+                      className="w-[74vw] max-w-[280px] shrink-0 snap-start sm:w-auto sm:max-w-none"
                     >
-                      <div className="aspect-square w-full overflow-hidden bg-[#dce1e7]">
-                        <img
-                          src={office.image}
-                          alt={office.alt}
-                          referrerPolicy="no-referrer"
-                          className="h-full w-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
-                        />
-                      </div>
-                      <p className="mt-3 text-[11px] font-medium tracking-[0.16em] text-[#002a5c] uppercase transition-opacity group-hover:opacity-75">
-                        {office.country}
-                      </p>
-                    </button>
-                  </Reveal>
-                ))}
+                      <button
+                        type="button"
+                        onClick={() => setModal({ type: 'offices', id: office.id })}
+                        className="group w-full cursor-pointer text-center"
+                      >
+                        <div className="aspect-square w-full overflow-hidden bg-[#dce1e7]">
+                          <img
+                            src={office.image}
+                            alt={office.alt}
+                            referrerPolicy="no-referrer"
+                            className="h-full w-full object-cover object-center transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
+                          />
+                        </div>
+                        <p className="mt-3 text-[11px] font-medium tracking-[0.16em] text-[#002a5c] uppercase transition-opacity group-hover:opacity-75">
+                          {office.country}
+                        </p>
+                      </button>
+                    </Reveal>
+                  ))}
+                </div>
               </div>
             </div>
           </div>
@@ -577,12 +595,12 @@ export function Option1Wellington() {
             (mirrors "Our proposals / FOR AN UNFORGETTABLE STAY | SEE ALL →")
         ================================================================ */}
         <section className="w-full bg-[#061a33] py-12 text-white md:py-14">
-          <Reveal className="mx-auto flex max-w-[1220px] flex-col items-start justify-between gap-6 px-6 sm:flex-row sm:items-center md:px-12">
+          <Reveal className="mx-auto flex max-w-[1220px] flex-col items-start justify-between gap-6 px-5 sm:flex-row sm:items-center sm:px-6 md:px-12">
             <div>
-              <p className="font-calligraphy text-[38px] leading-[0.85] text-white md:text-[44px]">
+              <p className="font-calligraphy text-[32px] leading-[0.85] text-white sm:text-[38px] md:text-[44px]">
                 Corporate brochure
               </p>
-              <p className="mt-2 text-[14px] font-light tracking-[0.14em] text-white/90 uppercase md:text-[18px]">
+              <p className="mt-2 text-[13px] font-light tracking-[0.14em] text-white/90 uppercase sm:text-[14px] md:text-[18px]">
                 Explore our complete profile &amp; services
               </p>
             </div>
@@ -604,9 +622,9 @@ export function Option1Wellington() {
             SECTION 8: LANDMARK MOMENTS HORIZONTAL GALLERY
             (mirrors "WELLINGTON MOMENTS / HOTELWELLINGTONMADRID 📷")
         ================================================================ */}
-        <section className="w-full bg-white py-20 md:py-24">
-          <Reveal className="mx-auto flex max-w-[1320px] items-center justify-between gap-4 px-6 pb-8 md:px-12">
-            <h2 className="font-editorial text-xl font-light tracking-[0.12em] text-[#3c5472] uppercase md:text-[26px]">
+        <section className="w-full bg-white py-16 md:py-24">
+          <Reveal className="mx-auto flex max-w-[1320px] items-center justify-between gap-4 px-5 pb-6 sm:px-6 sm:pb-8 md:px-12">
+            <h2 className="font-editorial text-lg font-light tracking-[0.1em] text-[#3c5472] uppercase sm:text-xl sm:tracking-[0.12em] md:text-[26px]">
               Landmark Moments
             </h2>
             <div className="flex items-center gap-3">
@@ -629,7 +647,7 @@ export function Option1Wellington() {
               <button
                 type="button"
                 onClick={() => setModal({ type: 'project', id: PROJECTS[0].id })}
-                className="inline-flex cursor-pointer items-center gap-2 text-[11px] font-medium tracking-[0.16em] text-[#3c5472] uppercase transition-opacity hover:opacity-75"
+                className="inline-flex shrink-0 cursor-pointer items-center gap-2 text-[11px] font-medium tracking-[0.16em] text-[#3c5472] uppercase transition-opacity hover:opacity-75"
               >
                 Sayyar.bh
                 <Instagram className="h-4 w-4" strokeWidth={1.4} />
@@ -639,14 +657,14 @@ export function Option1Wellington() {
 
           <div
             ref={momentsScrollRef}
-            className="no-scrollbar flex gap-5 overflow-x-auto px-6 md:gap-6 md:px-12"
+            className="mobile-scroller no-scrollbar flex gap-4 overflow-x-auto px-5 pb-2 scroll-px-5 sm:gap-5 sm:px-6 sm:scroll-px-6 md:gap-6 md:px-12"
           >
             {GALLERY_MOMENTS.map((item, idx) => (
-              <Reveal key={item.id} delay={idx * 70} className="shrink-0">
+              <Reveal key={item.id} delay={idx * 70} className="shrink-0 snap-start">
                 <button
                   type="button"
                   onClick={() => setModal({ type: 'project', id: item.id.startsWith('gallery') ? PROJECTS[idx % 3].id : item.id })}
-                  className="group relative aspect-square w-[250px] shrink-0 cursor-pointer overflow-hidden bg-[#ebedf0] md:w-[270px]"
+                  className="group relative aspect-square w-[76vw] max-w-[260px] shrink-0 cursor-pointer overflow-hidden bg-[#ebedf0] sm:w-[250px] md:w-[270px]"
                   aria-label={`Inspect ${item.shortTitle}`}
                 >
                   <img
@@ -665,13 +683,13 @@ export function Option1Wellington() {
             SECTION 9: NEWSLETTER SIGNUP BAND
             (mirrors Wellington "Newsletter / STAY UP TO DATE...")
         ================================================================ */}
-        <section id="newsletter" className="w-full bg-[#ebedf0] py-16 md:py-20">
-          <Reveal className="mx-auto grid max-w-[1220px] grid-cols-1 gap-8 px-6 md:grid-cols-12 md:items-start md:px-12">
+        <section id="newsletter" className="w-full bg-[#ebedf0] py-14 md:py-20">
+          <Reveal className="mx-auto grid max-w-[1220px] grid-cols-1 gap-8 px-5 sm:px-6 md:grid-cols-12 md:items-start md:px-12">
             <div className="md:col-span-4">
-              <p className="font-calligraphy text-[38px] leading-[0.85] text-[#002a5c]">
+              <p className="font-calligraphy text-[34px] leading-[0.85] text-[#002a5c] sm:text-[38px]">
                 Newsletter
               </p>
-              <p className="mt-2 text-[14px] font-light leading-[1.45] tracking-[0.12em] text-[#3c5472] uppercase">
+              <p className="mt-2 text-[13px] font-light leading-[1.45] tracking-[0.12em] text-[#3c5472] uppercase sm:text-[14px]">
                 Stay up to date with
                 <br />
                 our latest news
@@ -679,7 +697,7 @@ export function Option1Wellington() {
             </div>
 
             <form onSubmit={handleNewsletterSubmit} className="md:col-span-8">
-              <div className="grid grid-cols-1 gap-4 sm:grid-cols-12">
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-12 sm:gap-4">
                 <input
                   type="text"
                   placeholder="Name"
@@ -688,7 +706,7 @@ export function Option1Wellington() {
                     setNewsName(e.target.value);
                     if (newsStatus !== 'idle') setNewsStatus('idle');
                   }}
-                  className="border-b border-[#b9c1cc] bg-white/70 px-4 py-2.5 text-[13px] text-[#1c2633] placeholder-[#6c7888] outline-none transition-colors focus:border-[#002a5c] sm:col-span-5"
+                  className="min-h-[44px] border-b border-[#b9c1cc] bg-white/70 px-4 py-2.5 text-[13px] text-[#1c2633] placeholder-[#6c7888] outline-none transition-colors focus:border-[#002a5c] sm:col-span-5"
                 />
                 <input
                   type="email"
@@ -698,11 +716,11 @@ export function Option1Wellington() {
                     setNewsEmail(e.target.value);
                     if (newsStatus !== 'idle') setNewsStatus('idle');
                   }}
-                  className="border-b border-[#b9c1cc] bg-white/70 px-4 py-2.5 text-[13px] text-[#1c2633] placeholder-[#6c7888] outline-none transition-colors focus:border-[#002a5c] sm:col-span-5"
+                  className="min-h-[44px] border-b border-[#b9c1cc] bg-white/70 px-4 py-2.5 text-[13px] text-[#1c2633] placeholder-[#6c7888] outline-none transition-colors focus:border-[#002a5c] sm:col-span-5"
                 />
                 <button
                   type="submit"
-                  className="cursor-pointer bg-[#002a5c] px-6 py-2.5 text-[12px] font-medium tracking-[0.12em] text-white transition-colors hover:bg-[#143f73] sm:col-span-2"
+                  className="min-h-[44px] cursor-pointer bg-[#002a5c] px-6 py-2.5 text-[12px] font-medium tracking-[0.12em] text-white transition-colors hover:bg-[#143f73] sm:col-span-2"
                 >
                   Send
                 </button>
@@ -760,10 +778,38 @@ export function Option1Wellington() {
           <rect width="100%" height="100%" fill="url(#sayyar-crest-pattern)" />
         </svg>
 
-        <div className="relative z-10 mx-auto grid max-w-[1220px] grid-cols-1 items-center gap-12 px-6 md:grid-cols-12 md:px-12">
-          {/* Left column: social icons + concise nav links */}
-          <div className="flex flex-col items-center gap-6 md:col-span-4 md:items-start">
-            <div className="flex items-center gap-4 text-[#002a5c]">
+        <div className="relative z-10 mx-auto grid max-w-[1220px] grid-cols-1 items-center gap-6 px-5 sm:px-6 md:grid-cols-12 md:gap-12 md:px-12">
+          {/* Center column shown first on mobile for crisp identity */}
+          <div className="order-1 flex flex-col items-center gap-5 md:order-2 md:col-span-4">
+            <img
+              src="/assets/sayyar/sayyar-logo-navy.png"
+              alt="Sayyar Trading Agencies"
+              referrerPolicy="no-referrer"
+              className="h-16 w-auto object-contain sm:h-20 md:h-24"
+            />
+            <div className="flex items-center gap-5 text-[#002a5c] md:hidden">
+              <button
+                type="button"
+                onClick={() => setModal({ type: 'offices', id: 'bahrain' })}
+                aria-label="Sayyar Facebook"
+                className="cursor-pointer p-1 transition-opacity hover:opacity-70"
+              >
+                <Facebook className="h-4 w-4" strokeWidth={1.6} />
+              </button>
+              <button
+                type="button"
+                onClick={() => setModal({ type: 'project', id: PROJECTS[0].id })}
+                aria-label="Sayyar Instagram"
+                className="cursor-pointer p-1 transition-opacity hover:opacity-70"
+              >
+                <Instagram className="h-4 w-4" strokeWidth={1.6} />
+              </button>
+            </div>
+          </div>
+
+          {/* Left column: social icons (desktop) + collapsible Quick Links (mobile) */}
+          <div className="order-2 border-t border-[#002a5c]/15 md:order-1 md:col-span-4 md:flex md:flex-col md:items-start md:gap-6 md:border-t-0">
+            <div className="hidden items-center gap-4 text-[#002a5c] md:flex">
               <button
                 type="button"
                 onClick={() => setModal({ type: 'offices', id: 'bahrain' })}
@@ -781,53 +827,64 @@ export function Option1Wellington() {
                 <Instagram className="h-4 w-4" strokeWidth={1.6} />
               </button>
             </div>
-            <nav className="flex flex-wrap justify-center gap-5 text-[11px] font-medium tracking-[0.14em] text-[#455466] uppercase md:justify-start">
-              <button
-                type="button"
-                onClick={() => setModal({ type: 'profile' })}
-                className="cursor-pointer transition-colors hover:text-[#002a5c]"
-              >
-                Profile
-              </button>
-              <button
-                type="button"
-                onClick={() => setModal({ type: 'careers' })}
-                className="cursor-pointer transition-colors hover:text-[#002a5c]"
-              >
-                Careers
-              </button>
-              <button
-                type="button"
-                onClick={() => setModal({ type: 'offices', id: 'bahrain' })}
-                className="cursor-pointer transition-colors hover:text-[#002a5c]"
-              >
-                Contact
-              </button>
-            </nav>
+            <FooterAccordion
+              title="Quick Links"
+              theme="light-navy"
+              hideDesktopHeading
+              headingClassName="text-[11px] font-medium tracking-[0.14em] text-[#002a5c] uppercase"
+            >
+              <nav className="flex flex-col items-start gap-2.5 text-[11px] font-medium tracking-[0.14em] text-[#455466] uppercase md:flex-row md:flex-wrap md:gap-5">
+                <button
+                  type="button"
+                  onClick={() => setModal({ type: 'profile' })}
+                  className="cursor-pointer py-0.5 transition-colors hover:text-[#002a5c]"
+                >
+                  Profile
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setModal({ type: 'careers' })}
+                  className="cursor-pointer py-0.5 transition-colors hover:text-[#002a5c]"
+                >
+                  Careers
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setModal({ type: 'offices', id: 'bahrain' })}
+                  className="cursor-pointer py-0.5 transition-colors hover:text-[#002a5c]"
+                >
+                  Contact
+                </button>
+              </nav>
+            </FooterAccordion>
           </div>
 
-          {/* Center column: Original Sayyar bilingual navy logo */}
-          <div className="flex justify-center md:col-span-4">
-            <img
-              src="/assets/sayyar/sayyar-logo-navy.png"
-              alt="Sayyar Trading Agencies"
-              referrerPolicy="no-referrer"
-              className="h-20 w-auto object-contain md:h-24"
-            />
-          </div>
-
-          {/* Right column: Headquarters address + direct contact */}
-          <div className="grid grid-cols-1 gap-4 text-center text-[10px] leading-[1.9] tracking-[0.12em] text-[#4a5869] uppercase sm:grid-cols-2 md:col-span-4 md:text-left">
-            <div>
-              <p className="font-medium text-[#002a5c]">Sayyar Trading Agencies</p>
-              <p>P.O. Box 549, Manama</p>
-              <p>Kingdom of Bahrain</p>
-            </div>
-            <div className="tabular-nums">
-              <p>+973 17290111</p>
-              <p>Fax: +973 17290507</p>
-              <p>info@sayyar.bh</p>
-            </div>
+          {/* Right column: collapsible Headquarters & Direct Contact on mobile, 2-col static on desktop */}
+          <div className="order-3 grid grid-cols-1 gap-0 text-[11px] leading-[1.9] tracking-[0.1em] text-[#4a5869] uppercase md:col-span-4 md:grid-cols-2 md:gap-4 md:text-left md:text-[10px] md:tracking-[0.12em]">
+            <FooterAccordion
+              title="Headquarters"
+              theme="light-navy"
+              hideDesktopHeading
+              headingClassName="text-[11px] font-medium tracking-[0.14em] text-[#002a5c] uppercase"
+            >
+              <div>
+                <p className="font-medium text-[#002a5c]">Sayyar Trading Agencies</p>
+                <p>P.O. Box 549, Manama</p>
+                <p>Kingdom of Bahrain</p>
+              </div>
+            </FooterAccordion>
+            <FooterAccordion
+              title="Direct Contact"
+              theme="light-navy"
+              hideDesktopHeading
+              headingClassName="text-[11px] font-medium tracking-[0.14em] text-[#002a5c] uppercase"
+            >
+              <div className="tabular-nums">
+                <p>+973 17290111</p>
+                <p>Fax: +973 17290507</p>
+                <p>info@sayyar.bh</p>
+              </div>
+            </FooterAccordion>
           </div>
         </div>
       </footer>
@@ -837,19 +894,19 @@ export function Option1Wellington() {
           (all 19 unique logos from brands.php — zero duplicates!)
       ================================================================ */}
       <section className="w-full border-t border-[#e4e8ee] bg-white py-8">
-        <div className="relative mx-auto flex max-w-[1380px] items-center px-6 md:px-12">
+        <div className="relative mx-auto flex max-w-[1380px] items-center px-2 sm:px-6 md:px-12">
           <button
             type="button"
             onClick={() => scrollStrip(brandsScrollRef, -1)}
             aria-label="Scroll brands left"
-            className="mr-3 shrink-0 cursor-pointer p-1 text-[#002a5c]/60 transition-colors hover:text-[#002a5c]"
+            className="mr-1 flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center text-[#002a5c]/65 transition-colors hover:text-[#002a5c] sm:mr-3"
           >
             <ChevronLeft className="h-4 w-4" strokeWidth={1.6} />
           </button>
 
           <div
             ref={brandsScrollRef}
-            className="no-scrollbar flex flex-1 items-center gap-10 overflow-x-auto py-2 md:gap-12"
+            className="mobile-scroller-free no-scrollbar flex flex-1 items-center gap-8 overflow-x-auto py-2 sm:gap-10 md:gap-12"
           >
             {BRANDS.map((brand) => (
               <button
@@ -857,7 +914,7 @@ export function Option1Wellington() {
                 type="button"
                 onClick={() => setModal({ type: 'brands' })}
                 title={brand.name}
-                className="shrink-0 cursor-pointer opacity-60 grayscale transition-all duration-200 hover:opacity-100 hover:grayscale-0"
+                className="shrink-0 snap-start cursor-pointer opacity-60 grayscale transition-all duration-200 hover:opacity-100 hover:grayscale-0"
               >
                 <img
                   src={brand.logo}
@@ -873,7 +930,7 @@ export function Option1Wellington() {
             type="button"
             onClick={() => scrollStrip(brandsScrollRef, 1)}
             aria-label="Scroll brands right"
-            className="ml-3 shrink-0 cursor-pointer p-1 text-[#002a5c]/60 transition-colors hover:text-[#002a5c]"
+            className="ml-1 flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center text-[#002a5c]/65 transition-colors hover:text-[#002a5c] sm:ml-3"
           >
             <ChevronRight className="h-4 w-4" strokeWidth={1.6} />
           </button>
@@ -883,8 +940,8 @@ export function Option1Wellington() {
       {/* ================================================================
           SECTION 12: BOTTOM DEEP NAVY COPYRIGHT BAR
       ================================================================ */}
-      <div className="w-full bg-[#002a5c] py-4 text-white/80">
-        <div className="mx-auto flex max-w-[1380px] flex-col items-center justify-between gap-3 px-6 text-[10px] tracking-[0.1em] sm:flex-row md:px-12">
+      <div className="w-full bg-[#002a5c] pt-4 pb-20 text-white/80 sm:py-4">
+        <div className="mx-auto flex max-w-[1380px] flex-col items-center justify-between gap-3 px-5 text-center text-[10px] tracking-[0.1em] sm:flex-row sm:px-6 sm:text-left md:px-12">
           <div className="flex flex-wrap items-center justify-center gap-4 sm:justify-start">
             <span>© Sayyar Trading Agencies. All Rights Reserved.</span>
             <button

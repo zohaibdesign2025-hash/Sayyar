@@ -27,7 +27,7 @@
   }
 
   body {
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 }
 
@@ -84,6 +84,18 @@
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+.mobile-scroller {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+}
+
+.mobile-scroller-free {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
 }
 
 @keyframes heroKenBurns {

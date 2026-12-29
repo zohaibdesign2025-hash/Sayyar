@@ -111,27 +111,27 @@ export function EditorialModal({ modal, onClose, onSwitch }: EditorialModalProps
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#061a33]/80 p-4 backdrop-blur-[3px] transition-opacity md:p-8"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[#061a33]/80 p-3 backdrop-blur-[3px] transition-opacity sm:p-4 md:p-8"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
     >
       <div
-        className="animate-modal-in relative max-h-[90vh] w-full max-w-4xl overflow-y-auto bg-[#f4f5f7] text-[#1c2633] shadow-2xl"
+        className="animate-modal-in relative max-h-[92svh] w-full max-w-4xl overflow-y-auto bg-[#f4f5f7] text-[#1c2633] shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           type="button"
           onClick={onClose}
           aria-label="Close dialog"
-          className="absolute right-5 top-5 z-10 flex h-10 w-10 cursor-pointer items-center justify-center border border-[#002a5c]/25 bg-white text-[#002a5c] transition-colors hover:bg-[#002a5c] hover:text-white"
+          className="absolute right-3 top-3 z-10 flex h-9 w-9 cursor-pointer items-center justify-center border border-[#002a5c]/25 bg-white text-[#002a5c] transition-colors hover:bg-[#002a5c] hover:text-white sm:right-5 sm:top-5 sm:h-10 sm:w-10"
         >
           <X className="h-4 w-4" strokeWidth={1.5} />
         </button>
 
         {modal.type === 'profile' && (
           <div>
-            <div className="h-60 w-full overflow-hidden bg-[#061a33] md:h-72">
+            <div className="h-48 w-full overflow-hidden bg-[#061a33] sm:h-60 md:h-72">
               <img
                 src={HERITAGE_IMAGE}
                 alt="Sayyar Trading Agencies flagship showroom gallery"
@@ -139,9 +139,9 @@ export function EditorialModal({ modal, onClose, onSwitch }: EditorialModalProps
                 className="h-full w-full object-cover object-center"
               />
             </div>
-            <div className="p-8 md:p-12">
+            <div className="p-5 sm:p-8 md:p-12">
               <p className="font-calligraphy text-3xl text-[#002a5c]">About Us</p>
-              <h2 className="font-editorial mt-1 text-3xl font-light tracking-[0.06em] text-[#002a5c] uppercase md:text-4xl">
+              <h2 className="font-editorial mt-1 pr-8 text-2xl font-light tracking-[0.06em] text-[#002a5c] uppercase sm:pr-0 sm:text-3xl md:text-4xl">
                 {modal.section === 'vision'
                   ? 'Vision, Mission & Values'
                   : modal.section === 'chairman'
@@ -281,9 +281,9 @@ export function EditorialModal({ modal, onClose, onSwitch }: EditorialModalProps
         )}
 
         {modal.type === 'divisions' && (
-          <div className="p-8 md:p-12">
-            <p className="font-calligraphy text-3xl text-[#002a5c]">Sayyar Trading Agencies</p>
-            <h2 className="font-editorial mt-1 text-3xl font-light tracking-[0.06em] text-[#002a5c] uppercase md:text-4xl">
+          <div className="p-5 sm:p-8 md:p-12">
+            <p className="font-calligraphy pr-10 text-3xl text-[#002a5c]">Sayyar Trading Agencies</p>
+            <h2 className="font-editorial mt-1 pr-8 text-2xl font-light tracking-[0.06em] text-[#002a5c] uppercase sm:pr-0 sm:text-3xl md:text-4xl">
               Core Divisions
             </h2>
             <div className="mt-8 space-y-8">
@@ -334,9 +334,9 @@ export function EditorialModal({ modal, onClose, onSwitch }: EditorialModalProps
         )}
 
         {modal.type === 'brands' && (
-          <div className="p-8 md:p-12">
-            <p className="font-calligraphy text-3xl text-[#002a5c]">International Partners</p>
-            <h2 className="font-editorial mt-1 text-3xl font-light tracking-[0.06em] text-[#002a5c] uppercase md:text-4xl">
+          <div className="p-5 sm:p-8 md:p-12">
+            <p className="font-calligraphy pr-10 text-3xl text-[#002a5c]">International Partners</p>
+            <h2 className="font-editorial mt-1 pr-8 text-2xl font-light tracking-[0.06em] text-[#002a5c] uppercase sm:pr-0 sm:text-3xl md:text-4xl">
               Brands We Serve
             </h2>
             <p className="mt-3 text-[13px] text-[#4f5c6b]">
@@ -364,7 +364,7 @@ export function EditorialModal({ modal, onClose, onSwitch }: EditorialModalProps
           const project = PROJECTS.find((p) => p.id === modal.id) ?? PROJECTS[0];
           return (
             <div>
-              <div className="h-72 w-full overflow-hidden bg-[#061a33] md:h-96">
+              <div className="h-52 w-full overflow-hidden bg-[#061a33] sm:h-72 md:h-96">
                 <img
                   src={project.image}
                   alt={project.alt}
@@ -372,11 +372,11 @@ export function EditorialModal({ modal, onClose, onSwitch }: EditorialModalProps
                   className="h-full w-full object-cover"
                 />
               </div>
-              <div className="p-8 md:p-12">
+              <div className="p-5 sm:p-8 md:p-12">
                 <p className="text-[11px] font-medium tracking-[0.18em] text-[#3c5472] uppercase">
                   {project.location}
                 </p>
-                <h2 className="font-editorial mt-2 text-3xl font-light tracking-[0.06em] text-[#002a5c] uppercase md:text-4xl">
+                <h2 className="font-editorial mt-2 text-2xl font-light tracking-[0.06em] text-[#002a5c] uppercase sm:text-3xl md:text-4xl">
                   {project.title}
                 </h2>
                 <p className="drop-cap-navy mt-5 text-[14px] leading-relaxed text-[#2c3846]">
@@ -394,9 +394,9 @@ export function EditorialModal({ modal, onClose, onSwitch }: EditorialModalProps
         })()}
 
         {modal.type === 'offices' && (
-          <div className="p-8 md:p-12">
-            <p className="font-calligraphy text-3xl text-[#002a5c]">Regional Presence</p>
-            <h2 className="font-editorial mt-1 text-3xl font-light tracking-[0.06em] text-[#002a5c] uppercase md:text-4xl">
+          <div className="p-5 sm:p-8 md:p-12">
+            <p className="font-calligraphy pr-10 text-3xl text-[#002a5c]">Regional Presence</p>
+            <h2 className="font-editorial mt-1 pr-8 text-2xl font-light tracking-[0.06em] text-[#002a5c] uppercase sm:pr-0 sm:text-3xl md:text-4xl">
               Contact Details
             </h2>
             <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
@@ -447,9 +447,9 @@ export function EditorialModal({ modal, onClose, onSwitch }: EditorialModalProps
         )}
 
         {modal.type === 'brochure' && (
-          <div className="p-8 md:p-12">
-            <p className="font-calligraphy text-3xl text-[#002a5c]">Corporate Brochure</p>
-            <h2 className="font-editorial mt-1 text-3xl font-light tracking-[0.06em] text-[#002a5c] uppercase md:text-4xl">
+          <div className="p-5 sm:p-8 md:p-12">
+            <p className="font-calligraphy pr-10 text-3xl text-[#002a5c]">Corporate Brochure</p>
+            <h2 className="font-editorial mt-1 pr-8 text-2xl font-light tracking-[0.06em] text-[#002a5c] uppercase sm:pr-0 sm:text-3xl md:text-4xl">
               Sayyar Group Overview
             </h2>
             <p className="mt-4 max-w-2xl text-[14px] leading-relaxed text-[#2c3846]">
@@ -499,7 +499,7 @@ export function EditorialModal({ modal, onClose, onSwitch }: EditorialModalProps
 
         {modal.type === 'careers' && (
           <div>
-            <div className="h-52 w-full overflow-hidden bg-[#061a33] md:h-60">
+            <div className="h-44 w-full overflow-hidden bg-[#061a33] sm:h-52 md:h-60">
               <img
                 src={HERITAGE_IMAGE}
                 alt="Sayyar Trading Agencies flagship showroom"
@@ -507,9 +507,9 @@ export function EditorialModal({ modal, onClose, onSwitch }: EditorialModalProps
                 className="h-full w-full object-cover object-center"
               />
             </div>
-            <div className="p-8 md:p-12">
+            <div className="p-5 sm:p-8 md:p-12">
               <p className="font-calligraphy text-3xl text-[#002a5c]">Careers</p>
-              <h2 className="font-editorial mt-1 text-3xl font-light tracking-[0.06em] text-[#002a5c] uppercase md:text-4xl">
+              <h2 className="font-editorial mt-1 text-2xl font-light tracking-[0.06em] text-[#002a5c] uppercase sm:text-3xl md:text-4xl">
                 Join the Sayyar Team
               </h2>
 

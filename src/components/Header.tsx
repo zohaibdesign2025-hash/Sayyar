@@ -161,7 +161,7 @@ export function Header({ onOpenModal, variant = 'classic' }: HeaderProps) {
       {variant === 'key' ? (
         <div className="fixed top-0 left-0 right-0 z-40">
           {/* Exact Key.co slim full-width announcement bar */}
-          <div className="w-full bg-[#001d40] px-4 py-2 text-center text-[11px] font-medium tracking-[0.06em] text-white/95">
+          <div className="w-full bg-[#001d40] px-3 py-1.5 text-center text-[10px] font-medium leading-snug tracking-[0.04em] text-white/95 sm:px-4 sm:py-2 sm:text-[11px] sm:tracking-[0.06em]">
             Established 1978 in the Kingdom of Bahrain · Serving Bahrain, Qatar &amp; Saudi Arabia
           </div>
 
@@ -169,11 +169,11 @@ export function Header({ onOpenModal, variant = 'classic' }: HeaderProps) {
           <header
             className={`w-full transition-colors duration-200 ${
               scrolled
-                ? 'border-b border-white/12 bg-[#06162b]/95 backdrop-blur-md py-3 shadow-md'
-                : 'bg-gradient-to-b from-[#041122]/65 to-transparent py-4 md:py-5'
+                ? 'border-b border-white/12 bg-[#06162b]/95 backdrop-blur-md py-2.5 sm:py-3 shadow-md'
+                : 'bg-gradient-to-b from-[#041122]/65 to-transparent py-3 sm:py-4 md:py-5'
             }`}
           >
-            <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between gap-6 px-6 md:px-12">
+            <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between gap-4 px-4 sm:gap-6 sm:px-6 md:px-12">
               {/* Left: Original Sayyar white wordmark */}
               <a
                 href="#hero"
@@ -189,7 +189,7 @@ export function Header({ onOpenModal, variant = 'classic' }: HeaderProps) {
                   alt="Sayyar Trading Agencies logo"
                   referrerPolicy="no-referrer"
                   className={`w-auto object-contain transition-all duration-200 ${
-                    scrolled ? 'h-9' : 'h-10 md:h-11'
+                    scrolled ? 'h-8 sm:h-9' : 'h-8 sm:h-10 md:h-11'
                   }`}
                 />
               </a>
@@ -285,7 +285,7 @@ export function Header({ onOpenModal, variant = 'classic' }: HeaderProps) {
                   type="button"
                   onClick={() => setDrawerOpen(true)}
                   aria-label="Open navigation menu"
-                  className="flex h-9 w-9 cursor-pointer items-center justify-center border border-white/25 text-white transition-colors hover:bg-white/10 sm:hidden"
+                  className="flex h-10 w-10 cursor-pointer items-center justify-center border border-white/25 text-white transition-colors hover:bg-white/10 sm:hidden"
                 >
                   <Menu className="h-5 w-5" strokeWidth={1.3} />
                 </button>
@@ -301,7 +301,7 @@ export function Header({ onOpenModal, variant = 'classic' }: HeaderProps) {
               : 'bg-gradient-to-b from-[#041122]/70 via-[#041122]/25 to-transparent py-5 md:py-6'
           }`}
         >
-          <div className="mx-auto flex w-full max-w-[1440px] items-start justify-between gap-6 px-6 md:px-12">
+          <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between gap-3 px-4 sm:gap-6 sm:px-6 md:items-start md:px-12">
             {/* Left: Original Sayyar bilingual white wordmark */}
             <a
               href="#hero"
@@ -317,13 +317,13 @@ export function Header({ onOpenModal, variant = 'classic' }: HeaderProps) {
                 alt="Sayyar Trading Agencies logo"
                 referrerPolicy="no-referrer"
                 className={`w-auto object-contain transition-all duration-200 ${
-                  scrolled ? 'h-10 md:h-11' : 'h-14 md:h-[74px]'
+                  scrolled ? 'h-9 sm:h-10 md:h-11' : 'h-10 sm:h-14 md:h-[74px]'
                 }`}
               />
             </a>
 
             {/* Right utility strip — exact original Option 1 design */}
-            <div className="flex items-center gap-4 pt-1 text-[11px] font-normal tracking-[0.14em] text-white/95 md:gap-5">
+            <div className="flex items-center gap-2.5 text-[11px] font-normal tracking-[0.14em] text-white/95 sm:gap-4 md:gap-5 md:pt-1">
               <a
                 href="tel:+97317290111"
                 className="hidden whitespace-nowrap shrink-0 tabular-nums transition-opacity hover:opacity-75 lg:inline-block"
@@ -380,7 +380,7 @@ export function Header({ onOpenModal, variant = 'classic' }: HeaderProps) {
               <button
                 type="button"
                 onClick={() => openAndClose({ type: 'brochure' })}
-                className="whitespace-nowrap shrink-0 cursor-pointer border border-white/70 bg-[#002a5c] px-5 py-2 text-[11px] font-medium tracking-[0.16em] text-white uppercase transition-colors hover:bg-[#143f73]"
+                className="whitespace-nowrap shrink-0 cursor-pointer border border-white/70 bg-[#002a5c] px-3 py-1.5 text-[10px] font-medium tracking-[0.14em] text-white uppercase transition-colors hover:bg-[#143f73] sm:px-5 sm:py-2 sm:text-[11px] sm:tracking-[0.16em]"
               >
                 Brochure
               </button>
@@ -389,7 +389,7 @@ export function Header({ onOpenModal, variant = 'classic' }: HeaderProps) {
                 type="button"
                 onClick={() => setDrawerOpen(true)}
                 aria-label="Open navigation menu"
-                className="flex h-9 w-9 cursor-pointer items-center justify-center text-white transition-opacity hover:opacity-75 focus:outline-none focus-visible:ring-1 focus-visible:ring-white"
+                className="flex h-10 w-10 cursor-pointer items-center justify-center text-white transition-opacity hover:opacity-75 focus:outline-none focus-visible:ring-1 focus-visible:ring-white"
               >
                 <Menu className="h-6 w-6" strokeWidth={1.2} />
               </button>
