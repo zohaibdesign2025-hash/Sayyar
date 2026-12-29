@@ -1,0 +1,6 @@
+{
+  "name": "Sayyar Trading Agencies",
+  "description": "Established in 1978, Sayyar Trading Agencies (STA) is a diversified family enterprise in the Kingdom of Bahrain offering specialized products and services across Bahrain, Qatar, and Saudi Arabia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

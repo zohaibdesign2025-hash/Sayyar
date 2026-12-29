@@ -1,0 +1,206 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-deep: #061a33;
+  --color-navy: #002a5c;
+  --color-navy-mid: #143f73;
+  --color-navy-muted: #3c5472;
+  --color-surface-white: #ffffff;
+  --color-surface-alabaster: #f4f5f7;
+  --color-surface-stone: #ebedf0;
+  --color-surface-footer: #eff1f4;
+  --color-ink: #1c2633;
+  --color-ink-muted: #566374;
+  --color-hairline: #d7dce3;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-script: "Pinyon Script", "Cormorant Garamond", cursive;
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #1c2633;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-key-serif {
+  font-family: "Lora", Georgia, "Times New Roman", serif;
+}
+
+.font-lar42-display {
+  font-family: "Instrument Serif", Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  font-feature-settings: "liga" 1, "kern" 1;
+}
+
+.font-lar42-sans {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-calligraphy {
+  font-family: var(--font-script);
+}
+
+.drop-cap-light::first-letter {
+  font-family: var(--font-script);
+  float: left;
+  font-size: 3.25rem;
+  line-height: 0.72;
+  padding-right: 0.42rem;
+  padding-top: 0.35rem;
+  color: #ffffff;
+  font-weight: 400;
+}
+
+.drop-cap-navy::first-letter {
+  font-family: var(--font-script);
+  float: left;
+  font-size: 3.45rem;
+  line-height: 0.72;
+  padding-right: 0.42rem;
+  padding-top: 0.38rem;
+  color: #002a5c;
+  font-weight: 400;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes heroKenBurns {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.045);
+  }
+}
+
+@keyframes editorialFadeUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes modalScaleIn {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes optionFadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes hairlineGrow {
+  0% {
+    transform: scaleX(0);
+    transform-origin: left center;
+  }
+  100% {
+    transform: scaleX(1);
+    transform-origin: left center;
+  }
+}
+
+@keyframes partnerMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes topoDrift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(-14px, 8px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: heroKenBurns 12s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-fade-up {
+  animation: editorialFadeUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-modal-in {
+  animation: modalScaleIn 0.38s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-option-in {
+  animation: optionFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hairline {
+  animation: hairlineGrow 0.95s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-partner-marquee {
+  animation: partnerMarquee 28s linear infinite;
+}
+
+.animate-partner-marquee:hover {
+  animation-play-state: paused;
+}
+
+.animate-topo-drift {
+  animation: topoDrift 26s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-ken-burns,
+  .animate-fade-up,
+  .animate-modal-in,
+  .animate-option-in,
+  .animate-hairline,
+  .animate-partner-marquee,
+  .animate-topo-drift {
+    animation: none;
+  }
+}
